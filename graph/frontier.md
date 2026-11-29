@@ -20,6 +20,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:autonomous-driving` | `kt:object-detection`, `kt:semantic-segmentation`, `kt:yolo` |
 | `kt:herbert-a-simon` | `kt:allen-newell`, `kt:general-problem-solver`, `kt:logic-theorist` |
 | `kt:physical-symbol-system-hypothesis` | `kt:allen-newell`, `kt:heuristic-search`, `kt:symbolic-ai` |
+| `kt:post-training-quantization` | `kt:awq`, `kt:gptq`, `kt:smoothquant` |
 | `kt:prompt-tuning` | `kt:mrkl-systems`, `kt:automatic-prompt-optimization`, `kt:parameter-efficient-fine-tuning` |
 | `kt:allen-institute-for-ai` | `kt:commonsenseqa`, `kt:decomposed-prompting` |
 | `kt:alpha-beta-pruning` | `kt:deep-blue`, `kt:monte-carlo-tree-search` |
@@ -42,6 +43,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:expected-sarsa` | `kt:sarsa`, `kt:sarsa` |
 | `kt:explainable-ai` | `kt:ai-ethics`, `kt:fairness-accountability-and-transparency` |
 | `kt:export-control-reform-act` | `kt:ai-chip-export-controls`, `kt:bureau-of-industry-and-security` |
+| `kt:fastertransformer` | `kt:orca-serving-system`, `kt:smoothquant` |
 | `kt:finetuned-language-models-are-zero-shot-learners` | `kt:zero-shot-prompting`, `kt:instruction-tuning` |
 | `kt:finite-automaton` | `kt:a-logical-calculus-of-the-ideas-immanent-in-nervous-activity`, `kt:hidden-markov-model` |
 | `kt:highway-network` | `kt:residual-connection`, `kt:residual-connection` |
@@ -56,6 +58,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:judging-llm-as-a-judge-with-mt-bench-and-chatbot-arena` | `kt:llm-as-a-judge`, `kt:mt-bench` |
 | `kt:knowledge-base` | `kt:dendral`, `kt:expert-systems` |
 | `kt:latent-semantic-analysis` | `kt:glove`, `kt:semantic-search` |
+| `kt:llm-int8` | `kt:smoothquant`, `kt:smoothquant` |
 | `kt:lmsys` | `kt:chatbot-arena`, `kt:mt-bench` |
 | `kt:lora` | `kt:parameter-efficient-fine-tuning`, `kt:qlora` |
 | `kt:marvin-minsky` | `kt:dartmouth-workshop`, `kt:perceptron` |
@@ -73,7 +76,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:nist` | `kt:nist-ai-risk-management-framework`, `kt:nist-generative-ai-profile` |
 | `kt:online-learning` | `kt:adagrad`, `kt:contextual-bandit` |
 | `kt:post-training` | `kt:hugging-face-trl`, `kt:instruction-tuning` |
-| `kt:post-training-quantization` | `kt:awq`, `kt:gptq` |
 | `kt:princeton-university` | `kt:swe-agent`, `kt:swe-bench` |
 | `kt:probabilistic-relevance-framework` | `kt:bm25`, `kt:bm25` |
 | `kt:scikit-learn` | `kt:dimensionality-reduction`, `kt:principal-component-analysis` |
@@ -242,7 +244,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:fast-r-cnn` | `kt:faster-r-cnn` |
 | `kt:fast-transformer-decoding-one-write-head-is-all-you-need` | `kt:multi-query-attention` |
 | `kt:faster-r-cnn-towards-real-time-object-detection-with-region-proposal-networks` | `kt:faster-r-cnn` |
-| `kt:fastertransformer` | `kt:orca-serving-system` |
 | `kt:fasttext` | `kt:word2vec` |
 | `kt:feature-engineering` | `kt:representation-learning` |
 | `kt:feature-pyramid-network` | `kt:mask-r-cnn` |
@@ -492,6 +493,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:show-and-tell-a-neural-image-caption-generator` | `kt:image-captioning` |
 | `kt:show-your-work-scratchpads-for-intermediate-computation-with-language-models` | `kt:scratchpad` |
 | `kt:singular-value-decomposition` | `kt:principal-component-analysis` |
+| `kt:smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models` | `kt:smoothquant` |
 | `kt:softmax-function` | `kt:attention-mechanism` |
 | `kt:softmax-regression` | `kt:image-classification` |
 | `kt:sparse-transformer` | `kt:language-models-are-few-shot-learners` |

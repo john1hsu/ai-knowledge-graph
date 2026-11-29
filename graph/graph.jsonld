@@ -14046,6 +14046,9 @@
         },
         {
           "@id": "kt:gptq"
+        },
+        {
+          "@id": "kt:smoothquant"
         }
       ],
       "kto:usedIn": [
@@ -14160,6 +14163,99 @@
       "kto:usedIn": [
         {
           "@id": "kt:self-consistency"
+        }
+      ]
+    },
+    {
+      "@id": "kt:smoothquant",
+      "@type": "kto:Algorithm",
+      "skos:prefLabel": "SmoothQuant",
+      "skos:definition": "A training-free post-training quantization method for large language models that divides activations and multiplies weights by the same per-channel smoothing factors, shifting the difficulty of activation outliers into the weights so that both can be stored and multiplied in INT8 (W8A8) with near-FP16 accuracy.",
+      "kto:domain": "inference-and-optimization",
+      "dcterms:created": "2026-11-29",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+          "dcterms:publisher": "Xiao, Lin, Seznec, Wu, Demouth and Han (MIT and NVIDIA); authors' arXiv version 2211.10438v7",
+          "schema:url": "https://arxiv.org/html/2211.10438v7",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+          "dcterms:publisher": "Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202:38087-38099",
+          "schema:url": "https://proceedings.mlr.press/v202/xiao23c.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+          "dcterms:publisher": "Dettmers, Lewis, Belkada and Zettlemoyer; NeurIPS 2022, authors' arXiv version 2208.07339",
+          "schema:url": "https://arxiv.org/abs/2208.07339",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Numerical Precision",
+          "dcterms:publisher": "NVIDIA TensorRT-LLM documentation (version 1.1.0rc5)",
+          "schema:url": "https://nvidia.github.io/TensorRT-LLM/reference/precision.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/inference-and-optimization/smoothquant.md",
+      "skos:altLabel": [
+        "smooth quantization",
+        "SmoothQuant W8A8"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:quantization"
+        },
+        {
+          "@id": "kt:post-training-quantization"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:awq"
+        },
+        {
+          "@id": "kt:gptq"
+        },
+        {
+          "@id": "kt:large-language-model"
+        },
+        {
+          "@id": "kt:layer-normalization"
+        },
+        {
+          "@id": "kt:llm-inference-optimization"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:llm-int8"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:llm-int8"
+        }
+      ],
+      "kto:implementedIn": [
+        {
+          "@id": "kt:tensorrt-llm"
+        },
+        {
+          "@id": "kt:fastertransformer"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:model-serving"
         }
       ]
     },

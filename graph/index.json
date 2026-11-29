@@ -5366,6 +5366,25 @@
     ]
   },
   {
+    "id": "kt:smoothquant",
+    "title": "SmoothQuant",
+    "aliases": [
+      "smooth quantization",
+      "SmoothQuant W8A8"
+    ],
+    "type": "Algorithm",
+    "domain": "inference-and-optimization",
+    "file": "articles/inference-and-optimization/smoothquant.md",
+    "created": "2026-11-29",
+    "maturity": "established",
+    "source_urls": [
+      "https://arxiv.org/html/2211.10438v7",
+      "https://proceedings.mlr.press/v202/xiao23c.html",
+      "https://arxiv.org/abs/2208.07339",
+      "https://nvidia.github.io/TensorRT-LLM/reference/precision.html"
+    ]
+  },
+  {
     "id": "kt:speculative-decoding",
     "title": "Speculative decoding",
     "aliases": [

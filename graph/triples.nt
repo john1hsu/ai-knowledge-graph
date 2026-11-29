@@ -5623,6 +5623,7 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/quantization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/large-language-model> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/quantization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/model-pruning> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/quantization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/qlora> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/quantization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/quantization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/speculative-decoding> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/quantization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/quantization/s1> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/quantization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/quantization/s2> .
@@ -6436,6 +6437,32 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/sequence-to-sequence-learning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#evaluatedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/wmt-2014> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/sequence-to-sequence-learning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/sequence-to-sequence-learning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#usedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/automatic-speech-recognition> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://purl.org/dc/terms/created> "2026-11-29" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Algorithm> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2000/01/rdf-schema#label> "SmoothQuant" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#altLabel> "SmoothQuant W8A8" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#altLabel> "smooth quantization" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/post-training-quantization> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/quantization> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#definition> "A training-free post-training quantization method for large language models that divides activations and multiplies weights by the same per-channel smoothing factors, shifting the difficulty of activation outliers into the weights so that both can be stored and multiplied in INT8 (W8A8) with near-FP16 accuracy." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#prefLabel> "SmoothQuant" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/awq> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/gptq> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/large-language-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/layer-normalization> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/llm-inference-optimization> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/ai-knowledge-graph/id/llm-int8> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "inference-and-optimization" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#enables> <https://github.com/john1hsu/ai-knowledge-graph/id/model-serving> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/fastertransformer> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/tensorrt-llm> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/ai-knowledge-graph/id/llm-int8> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/smoothquant> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/a-logical-calculus-of-the-ideas-immanent-in-nervous-activity/s1> <http://purl.org/dc/terms/publisher> "Bulletin of Mathematical Biophysics 5, 115–133 (1943), DOI 10.1007/BF02478259; ML Anthology record" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/a-logical-calculus-of-the-ideas-immanent-in-nervous-activity/s1> <http://purl.org/dc/terms/title> "A Logical Calculus of the Ideas Immanent in Nervous Activity" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/a-logical-calculus-of-the-ideas-immanent-in-nervous-activity/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
@@ -13071,6 +13098,26 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/sequence-to-sequence-learning/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/sequence-to-sequence-learning/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/sequence-to-sequence-learning/s6> <https://schema.org/url> "https://arxiv.org/pdf/1910.10683v3" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s1> <http://purl.org/dc/terms/publisher> "Xiao, Lin, Seznec, Wu, Demouth and Han (MIT and NVIDIA); authors' arXiv version 2211.10438v7" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s1> <http://purl.org/dc/terms/title> "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s1> <https://schema.org/url> "https://arxiv.org/html/2211.10438v7" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s2> <http://purl.org/dc/terms/publisher> "Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202:38087-38099" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s2> <http://purl.org/dc/terms/title> "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s2> <https://schema.org/url> "https://proceedings.mlr.press/v202/xiao23c.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s3> <http://purl.org/dc/terms/publisher> "Dettmers, Lewis, Belkada and Zettlemoyer; NeurIPS 2022, authors' arXiv version 2208.07339" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s3> <http://purl.org/dc/terms/title> "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s3> <https://schema.org/url> "https://arxiv.org/abs/2208.07339" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s4> <http://purl.org/dc/terms/publisher> "NVIDIA TensorRT-LLM documentation (version 1.1.0rc5)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s4> <http://purl.org/dc/terms/title> "Numerical Precision" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/smoothquant/s4> <https://schema.org/url> "https://nvidia.github.io/TensorRT-LLM/reference/precision.html" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/speculative-decoding/s1> <http://purl.org/dc/terms/publisher> "ICML 2023, PMLR 202:19274–19286 (Leviathan, Kalman and Matias)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/speculative-decoding/s1> <http://purl.org/dc/terms/title> "Fast Inference from Transformers via Speculative Decoding" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/speculative-decoding/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
