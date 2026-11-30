@@ -4613,6 +4613,25 @@
     ]
   },
   {
+    "id": "kt:prompt-tuning",
+    "title": "Prompt tuning",
+    "aliases": [
+      "soft prompt tuning",
+      "parameter-efficient prompt tuning"
+    ],
+    "type": "Technique",
+    "domain": "training-and-adaptation",
+    "file": "articles/training-and-adaptation/prompt-tuning.md",
+    "created": "2026-11-30",
+    "maturity": "established",
+    "source_urls": [
+      "https://ar5iv.labs.arxiv.org/html/2104.08691",
+      "https://aclanthology.org/2022.acl-short.8",
+      "https://huggingface.co/docs/peft/main/en/conceptual_guides/prompting",
+      "https://huggingface.co/docs/peft/package_reference/prompt_tuning"
+    ]
+  },
+  {
     "id": "kt:proximal-policy-optimization",
     "title": "Proximal policy optimization",
     "aliases": [

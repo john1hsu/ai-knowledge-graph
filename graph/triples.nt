@@ -5504,6 +5504,32 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/prompt-sensitivity> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "prompting-and-reasoning" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/prompt-sensitivity> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/prompt-sensitivity> <https://github.com/john1hsu/ai-knowledge-graph/ontology#studiedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/ai-evaluation> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Technique> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2000/01/rdf-schema#label> "Prompt tuning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#altLabel> "parameter-efficient prompt tuning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#altLabel> "soft prompt tuning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/parameter-efficient-fine-tuning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#definition> "A parameter-efficient adaptation method that learns a short sequence of continuous \"soft prompt\" embeddings, prepended to the input of a frozen language model, so that only the prompt vectors are trained for each task." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#prefLabel> "Prompt tuning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/automatic-prompt-optimization> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/embeddings> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/lora> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/p-tuning-v2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/prompt-engineering> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/scaling-laws> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/ai-knowledge-graph/id/prefix-tuning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/ai-knowledge-graph/id/fine-tuning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/google> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "training-and-adaptation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#evaluatedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/superglue> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/the-power-of-scale-for-parameter-efficient-prompt-tuning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/proximal-policy-optimization> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/proximal-policy-optimization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Algorithm> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/proximal-policy-optimization> <http://www.w3.org/2000/01/rdf-schema#label> "Proximal policy optimization" .
@@ -12153,6 +12179,26 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-sensitivity/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-sensitivity/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-sensitivity/s5> <https://schema.org/url> "https://aclanthology.org/2024.tacl-1.52" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s1> <http://purl.org/dc/terms/publisher> "arXiv 2104.08691 (EMNLP 2021), Google Research (Lester, Al-Rfou and Constant)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s1> <http://purl.org/dc/terms/title> "The Power of Scale for Parameter-Efficient Prompt Tuning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s1> <https://schema.org/url> "https://ar5iv.labs.arxiv.org/html/2104.08691" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s2> <http://purl.org/dc/terms/publisher> "ACL 2022, Proceedings of the 60th Annual Meeting of the ACL, Volume 2 Short Papers (Liu et al.)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s2> <http://purl.org/dc/terms/title> "P-Tuning: Prompt Tuning Can Be Comparable to Fine-tuning Across Scales and Tasks" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s2> <https://schema.org/url> "https://aclanthology.org/2022.acl-short.8" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s3> <http://purl.org/dc/terms/publisher> "Hugging Face PEFT documentation, conceptual guide (main branch)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s3> <http://purl.org/dc/terms/title> "Soft prompts" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s3> <https://schema.org/url> "https://huggingface.co/docs/peft/main/en/conceptual_guides/prompting" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s4> <http://purl.org/dc/terms/publisher> "Hugging Face PEFT documentation, package reference" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s4> <http://purl.org/dc/terms/title> "Prompt tuning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/prompt-tuning/s4> <https://schema.org/url> "https://huggingface.co/docs/peft/package_reference/prompt_tuning" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/proximal-policy-optimization/s1> <http://purl.org/dc/terms/publisher> "Schulman, Wolski, Dhariwal, Radford and Klimov (OpenAI), arXiv 1707.06347, 2017" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/proximal-policy-optimization/s1> <http://purl.org/dc/terms/title> "Proximal Policy Optimization Algorithms" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/proximal-policy-optimization/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .

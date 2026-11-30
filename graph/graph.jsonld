@@ -24566,6 +24566,101 @@
       ]
     },
     {
+      "@id": "kt:prompt-tuning",
+      "@type": "kto:Technique",
+      "skos:prefLabel": "Prompt tuning",
+      "skos:definition": "A parameter-efficient adaptation method that learns a short sequence of continuous \"soft prompt\" embeddings, prepended to the input of a frozen language model, so that only the prompt vectors are trained for each task.",
+      "kto:domain": "training-and-adaptation",
+      "dcterms:created": "2026-11-30",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+          "dcterms:publisher": "arXiv 2104.08691 (EMNLP 2021), Google Research (Lester, Al-Rfou and Constant)",
+          "schema:url": "https://ar5iv.labs.arxiv.org/html/2104.08691",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "P-Tuning: Prompt Tuning Can Be Comparable to Fine-tuning Across Scales and Tasks",
+          "dcterms:publisher": "ACL 2022, Proceedings of the 60th Annual Meeting of the ACL, Volume 2 Short Papers (Liu et al.)",
+          "schema:url": "https://aclanthology.org/2022.acl-short.8",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Soft prompts",
+          "dcterms:publisher": "Hugging Face PEFT documentation, conceptual guide (main branch)",
+          "schema:url": "https://huggingface.co/docs/peft/main/en/conceptual_guides/prompting",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Prompt tuning",
+          "dcterms:publisher": "Hugging Face PEFT documentation, package reference",
+          "schema:url": "https://huggingface.co/docs/peft/package_reference/prompt_tuning",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/training-and-adaptation/prompt-tuning.md",
+      "skos:altLabel": [
+        "soft prompt tuning",
+        "parameter-efficient prompt tuning"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:parameter-efficient-fine-tuning"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:prompt-engineering"
+        },
+        {
+          "@id": "kt:embeddings"
+        },
+        {
+          "@id": "kt:lora"
+        },
+        {
+          "@id": "kt:automatic-prompt-optimization"
+        },
+        {
+          "@id": "kt:scaling-laws"
+        },
+        {
+          "@id": "kt:p-tuning-v2"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:the-power-of-scale-for-parameter-efficient-prompt-tuning"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:google"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:prefix-tuning"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:fine-tuning"
+        }
+      ],
+      "kto:evaluatedOn": [
+        {
+          "@id": "kt:superglue"
+        }
+      ],
+      "kto:implementedIn": [
+        {
+          "@id": "kt:hugging-face-peft"
+        }
+      ]
+    },
+    {
       "@id": "kt:qlora",
       "@type": "kto:Technique",
       "skos:prefLabel": "QLoRA",

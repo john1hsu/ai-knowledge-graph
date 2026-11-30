@@ -19,9 +19,10 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:application-specific-integrated-circuit` | `kt:deep-blue`, `kt:ai-accelerator`, `kt:tpu` |
 | `kt:autonomous-driving` | `kt:object-detection`, `kt:semantic-segmentation`, `kt:yolo` |
 | `kt:herbert-a-simon` | `kt:allen-newell`, `kt:general-problem-solver`, `kt:logic-theorist` |
+| `kt:hugging-face-peft` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
+| `kt:lora` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
 | `kt:physical-symbol-system-hypothesis` | `kt:allen-newell`, `kt:heuristic-search`, `kt:symbolic-ai` |
 | `kt:post-training-quantization` | `kt:awq`, `kt:gptq`, `kt:smoothquant` |
-| `kt:prompt-tuning` | `kt:mrkl-systems`, `kt:automatic-prompt-optimization`, `kt:parameter-efficient-fine-tuning` |
 | `kt:allen-institute-for-ai` | `kt:commonsenseqa`, `kt:decomposed-prompting` |
 | `kt:alpha-beta-pruning` | `kt:deep-blue`, `kt:monte-carlo-tree-search` |
 | `kt:alphabet-inc` | `kt:google-deepmind`, `kt:google` |
@@ -50,7 +51,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hugging-face` | `kt:hugging-face-transformers`, `kt:hugging-face-trl` |
 | `kt:hugging-face-diffusers` | `kt:diffusion-model`, `kt:latent-diffusion-model` |
 | `kt:hugging-face-hub` | `kt:datasheets-for-datasets`, `kt:model-cards` |
-| `kt:hugging-face-peft` | `kt:parameter-efficient-fine-tuning`, `kt:qlora` |
 | `kt:induction-head` | `kt:mechanistic-interpretability`, `kt:in-context-learning` |
 | `kt:inverted-index` | `kt:apache-lucene`, `kt:information-retrieval` |
 | `kt:iso-iec-27001` | `kt:iso-iec-42001`, `kt:iso-iec-42001` |
@@ -60,7 +60,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:latent-semantic-analysis` | `kt:glove`, `kt:semantic-search` |
 | `kt:llm-int8` | `kt:smoothquant`, `kt:smoothquant` |
 | `kt:lmsys` | `kt:chatbot-arena`, `kt:mt-bench` |
-| `kt:lora` | `kt:parameter-efficient-fine-tuning`, `kt:qlora` |
 | `kt:marvin-minsky` | `kt:dartmouth-workshop`, `kt:perceptron` |
 | `kt:masked-language-modeling` | `kt:self-supervised-learning`, `kt:bert` |
 | `kt:medical-image-analysis` | `kt:semantic-segmentation`, `kt:u-net` |
@@ -76,6 +75,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:nist` | `kt:nist-ai-risk-management-framework`, `kt:nist-generative-ai-profile` |
 | `kt:online-learning` | `kt:adagrad`, `kt:contextual-bandit` |
 | `kt:post-training` | `kt:hugging-face-trl`, `kt:instruction-tuning` |
+| `kt:prefix-tuning` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning` |
 | `kt:princeton-university` | `kt:swe-agent`, `kt:swe-bench` |
 | `kt:probabilistic-relevance-framework` | `kt:bm25`, `kt:bm25` |
 | `kt:scikit-learn` | `kt:dimensionality-reduction`, `kt:principal-component-analysis` |
@@ -421,6 +421,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:orca-a-distributed-serving-system-for-transformer-based-generative-models` | `kt:orca-serving-system` |
 | `kt:osworld-benchmarking-multimodal-agents-for-open-ended-tasks-in-real-computer-environments` | `kt:osworld` |
 | `kt:outlines` | `kt:structured-output` |
+| `kt:p-tuning-v2` | `kt:prompt-tuning` |
 | `kt:pac-learning` | `kt:statistical-learning-theory` |
 | `kt:paired-comparison` | `kt:bradley-terry-model` |
 | `kt:pal-program-aided-language-models` | `kt:program-aided-language-models` |
@@ -435,7 +436,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:playing-atari-with-deep-reinforcement-learning` | `kt:deep-q-network` |
 | `kt:policy-gradient-methods-for-reinforcement-learning-with-function-approximation` | `kt:policy-gradient` |
 | `kt:policy-iteration` | `kt:markov-decision-process` |
-| `kt:prefix-tuning` | `kt:parameter-efficient-fine-tuning` |
 | `kt:pregel` | `kt:langgraph` |
 | `kt:probabilistic-graphical-model` | `kt:conditional-random-field` |
 | `kt:process-reward-model` | `kt:test-time-compute` |
@@ -511,6 +511,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:strong-ai` | `kt:chinese-room-argument` |
 | `kt:structural-risk-minimization` | `kt:empirical-risk-minimization` |
 | `kt:stylegan` | `kt:generative-adversarial-network` |
+| `kt:superglue` | `kt:prompt-tuning` |
 | `kt:swe-agent-agent-computer-interfaces-enable-automated-software-engineering` | `kt:swe-agent` |
 | `kt:swe-bench-can-language-models-resolve-real-world-github-issues` | `kt:swe-bench` |
 | `kt:swiglu` | `kt:activation-function` |
@@ -529,6 +530,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:the-lottery-ticket-hypothesis-finding-sparse-trainable-neural-networks` | `kt:lottery-ticket-hypothesis` |
 | `kt:the-pascal-visual-object-classes-voc-challenge` | `kt:pascal-voc` |
 | `kt:the-perceptron-a-probabilistic-model-for-information-storage-and-organization-in-the-brain` | `kt:perceptron` |
+| `kt:the-power-of-scale-for-parameter-efficient-prompt-tuning` | `kt:prompt-tuning` |
 | `kt:through-silicon-via` | `kt:high-bandwidth-memory` |
 | `kt:thurstone-mosteller-model` | `kt:bradley-terry-model` |
 | `kt:tianqi-chen` | `kt:activation-checkpointing` |
