@@ -17729,6 +17729,110 @@
       ]
     },
     {
+      "@id": "kt:self-correction",
+      "@type": "kto:Technique",
+      "skos:prefLabel": "Self-correction",
+      "skos:definition": "The family of methods in which a large language model refines its own response at inference time, using feedback it generates itself (intrinsic self-correction) or feedback from external tools, knowledge or trained critics; evidence shows it is reliable mainly when that feedback is trustworthy.",
+      "kto:domain": "prompting-and-reasoning",
+      "dcterms:created": "2026-12-01",
+      "kto:maturity": "emerging",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Large Language Models Cannot Self-Correct Reasoning Yet (ICLR 2024 poster page)",
+          "dcterms:publisher": "ICLR 2024 (Huang, Chen, Mishra, Zheng, Yu, Song, Zhou)",
+          "schema:url": "https://iclr.cc/virtual/2024/poster/18956",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+          "dcterms:publisher": "arXiv 2310.01798v2 (Huang et al.; UIUC and Google DeepMind)",
+          "schema:url": "https://arxiv.org/html/2310.01798v2",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+          "dcterms:publisher": "TACL vol. 12, pp. 1417-1440, 2024 (Kamoi, Zhang, Zhang, Han, Zhang; Penn State and UIUC)",
+          "schema:url": "https://aclanthology.org/2024.tacl-1.78.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Automatically Correcting Large Language Models: Surveying the Landscape of Diverse Automated Correction Strategies",
+          "dcterms:publisher": "TACL vol. 12, pp. 484-506, 2024 (Pan, Saxon, Xu, Nathani, Wang, Wang; UC Santa Barbara)",
+          "schema:url": "https://aclanthology.org/2024.tacl-1.27.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Training Language Models to Self-Correct via Reinforcement Learning (ICLR 2025 proceedings)",
+          "dcterms:publisher": "ICLR 2025, pp. 54523-54549 (Kumar, Zhuang, Agarwal, Su et al.; Google DeepMind)",
+          "schema:url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/871ac99fdc5282d0301934d23945ebaa-Abstract-Conference.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Training Language Models to Self-Correct via Reinforcement Learning",
+          "dcterms:publisher": "arXiv 2409.12917v2 (Kumar et al., Google DeepMind)",
+          "schema:url": "https://arxiv.org/pdf/2409.12917",
+          "kto:sourceType": "primary"
+        }
+      ],
+      "kto:file": "articles/prompting-and-reasoning/self-correction.md",
+      "skos:altLabel": [
+        "LLM self-correction",
+        "intrinsic self-correction",
+        "automated correction of LLM outputs"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:test-time-compute"
+        },
+        {
+          "@id": "kt:prompt-engineering"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:self-refine-iterative-refinement-with-self-feedback"
+        },
+        {
+          "@id": "kt:reflexion"
+        },
+        {
+          "@id": "kt:tool-use"
+        },
+        {
+          "@id": "kt:reasoning-models"
+        },
+        {
+          "@id": "kt:multi-agent-debate"
+        },
+        {
+          "@id": "kt:process-reward-model"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:self-consistency"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:hallucination"
+        }
+      ],
+      "kto:evaluatedOn": [
+        {
+          "@id": "kt:gsm8k"
+        },
+        {
+          "@id": "kt:humaneval"
+        }
+      ],
+      "kto:trainedWith": [
+        {
+          "@id": "kt:reinforcement-learning"
+        }
+      ]
+    },
+    {
       "@id": "kt:self-refine-iterative-refinement-with-self-feedback",
       "@type": "kto:Work",
       "skos:prefLabel": "Self-Refine: Iterative Refinement with Self-Feedback",

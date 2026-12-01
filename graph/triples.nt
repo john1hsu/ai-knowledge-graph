@@ -6331,6 +6331,35 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/self-consistency> <https://github.com/john1hsu/ai-knowledge-graph/ontology#extends> <https://github.com/john1hsu/ai-knowledge-graph/id/chain-of-thought> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/self-consistency> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/self-consistency-improves-chain-of-thought-reasoning-in-language-models> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/self-consistency> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Technique> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2000/01/rdf-schema#label> "Self-correction" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#altLabel> "LLM self-correction" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#altLabel> "automated correction of LLM outputs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#altLabel> "intrinsic self-correction" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/prompt-engineering> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/test-time-compute> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#definition> "The family of methods in which a large language model refines its own response at inference time, using feedback it generates itself (intrinsic self-correction) or feedback from external tools, knowledge or trained critics; evidence shows it is reliable mainly when that feedback is trustworthy." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#prefLabel> "Self-correction" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/multi-agent-debate> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/process-reward-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/reasoning-models> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/reflexion> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/self-refine-iterative-refinement-with-self-feedback> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/tool-use> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s6> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <https://github.com/john1hsu/ai-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/ai-knowledge-graph/id/self-consistency> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "prompting-and-reasoning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <https://github.com/john1hsu/ai-knowledge-graph/ontology#evaluatedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/gsm8k> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <https://github.com/john1hsu/ai-knowledge-graph/ontology#evaluatedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/humaneval> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "emerging" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <https://github.com/john1hsu/ai-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/ai-knowledge-graph/id/hallucination> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/self-correction> <https://github.com/john1hsu/ai-knowledge-graph/ontology#trainedWith> <https://github.com/john1hsu/ai-knowledge-graph/id/reinforcement-learning> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/self-refine-iterative-refinement-with-self-feedback> <http://purl.org/dc/terms/created> "2026-11-11" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/self-refine-iterative-refinement-with-self-feedback> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Work> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/self-refine-iterative-refinement-with-self-feedback> <http://www.w3.org/2000/01/rdf-schema#label> "Self-Refine: Iterative Refinement with Self-Feedback" .
@@ -13004,6 +13033,36 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-consistency/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-consistency/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "preprint" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-consistency/s4> <https://schema.org/url> "https://arxiv.org/abs/2407.21787v3" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s1> <http://purl.org/dc/terms/publisher> "ICLR 2024 (Huang, Chen, Mishra, Zheng, Yu, Song, Zhou)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s1> <http://purl.org/dc/terms/title> "Large Language Models Cannot Self-Correct Reasoning Yet (ICLR 2024 poster page)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s1> <https://schema.org/url> "https://iclr.cc/virtual/2024/poster/18956" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s2> <http://purl.org/dc/terms/publisher> "arXiv 2310.01798v2 (Huang et al.; UIUC and Google DeepMind)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s2> <http://purl.org/dc/terms/title> "Large Language Models Cannot Self-Correct Reasoning Yet" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s2> <https://schema.org/url> "https://arxiv.org/html/2310.01798v2" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s3> <http://purl.org/dc/terms/publisher> "TACL vol. 12, pp. 1417-1440, 2024 (Kamoi, Zhang, Zhang, Han, Zhang; Penn State and UIUC)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s3> <http://purl.org/dc/terms/title> "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s3> <https://schema.org/url> "https://aclanthology.org/2024.tacl-1.78.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s4> <http://purl.org/dc/terms/publisher> "TACL vol. 12, pp. 484-506, 2024 (Pan, Saxon, Xu, Nathani, Wang, Wang; UC Santa Barbara)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s4> <http://purl.org/dc/terms/title> "Automatically Correcting Large Language Models: Surveying the Landscape of Diverse Automated Correction Strategies" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s4> <https://schema.org/url> "https://aclanthology.org/2024.tacl-1.27.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s5> <http://purl.org/dc/terms/publisher> "ICLR 2025, pp. 54523-54549 (Kumar, Zhuang, Agarwal, Su et al.; Google DeepMind)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s5> <http://purl.org/dc/terms/title> "Training Language Models to Self-Correct via Reinforcement Learning (ICLR 2025 proceedings)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s5> <https://schema.org/url> "https://proceedings.iclr.cc/paper_files/paper/2025/hash/871ac99fdc5282d0301934d23945ebaa-Abstract-Conference.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s6> <http://purl.org/dc/terms/publisher> "arXiv 2409.12917v2 (Kumar et al., Google DeepMind)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s6> <http://purl.org/dc/terms/title> "Training Language Models to Self-Correct via Reinforcement Learning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/self-correction/s6> <https://schema.org/url> "https://arxiv.org/pdf/2409.12917" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-refine-iterative-refinement-with-self-feedback/s1> <http://purl.org/dc/terms/publisher> "NeurIPS 2023, Advances in Neural Information Processing Systems 36 (Madaan, Tandon, Gupta, Hallinan, Gao, Wiegreffe, Alon, Dziri, Prabhumoye, Yang, Gupta, Majumder, Hermann, Welleck, Yazdanbakhsh, Clark)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-refine-iterative-refinement-with-self-feedback/s1> <http://purl.org/dc/terms/title> "Self-Refine: Iterative Refinement with Self-Feedback (abstract page)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/self-refine-iterative-refinement-with-self-feedback/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .

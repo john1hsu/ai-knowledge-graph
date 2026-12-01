@@ -78,8 +78,8 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:prefix-tuning` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning` |
 | `kt:princeton-university` | `kt:swe-agent`, `kt:swe-bench` |
 | `kt:probabilistic-relevance-framework` | `kt:bm25`, `kt:bm25` |
+| `kt:process-reward-model` | `kt:self-correction`, `kt:test-time-compute` |
 | `kt:scikit-learn` | `kt:dimensionality-reduction`, `kt:principal-component-analysis` |
-| `kt:self-correction` | `kt:reflexion`, `kt:self-refine-iterative-refinement-with-self-feedback` |
 | `kt:self-play` | `kt:alphago-zero`, `kt:alphazero` |
 | `kt:self-refine` | `kt:agentic-workflow`, `kt:voyager` |
 | `kt:sequence-parallelism` | `kt:tensor-parallelism`, `kt:activation-checkpointing` |
@@ -395,6 +395,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:monte-carlo-dropout` | `kt:dropout` |
 | `kt:ms-marco` | `kt:reranking` |
 | `kt:mteb` | `kt:beir` |
+| `kt:multi-agent-debate` | `kt:self-correction` |
 | `kt:multi-task-learning` | `kt:transfer-learning` |
 | `kt:multimodal-learning` | `kt:vision-language-model` |
 | `kt:murray-campbell` | `kt:deep-blue` |
@@ -438,7 +439,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:policy-iteration` | `kt:markov-decision-process` |
 | `kt:pregel` | `kt:langgraph` |
 | `kt:probabilistic-graphical-model` | `kt:conditional-random-field` |
-| `kt:process-reward-model` | `kt:test-time-compute` |
 | `kt:product-quantization` | `kt:faiss` |
 | `kt:program-induction` | `kt:program-induction-by-rationale-generation` |
 | `kt:program-of-thoughts` | `kt:program-aided-language-models` |

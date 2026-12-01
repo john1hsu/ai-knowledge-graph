@@ -5276,6 +5276,28 @@
     ]
   },
   {
+    "id": "kt:self-correction",
+    "title": "Self-correction",
+    "aliases": [
+      "LLM self-correction",
+      "intrinsic self-correction",
+      "automated correction of LLM outputs"
+    ],
+    "type": "Technique",
+    "domain": "prompting-and-reasoning",
+    "file": "articles/prompting-and-reasoning/self-correction.md",
+    "created": "2026-12-01",
+    "maturity": "emerging",
+    "source_urls": [
+      "https://iclr.cc/virtual/2024/poster/18956",
+      "https://arxiv.org/html/2310.01798v2",
+      "https://aclanthology.org/2024.tacl-1.78.pdf",
+      "https://aclanthology.org/2024.tacl-1.27.pdf",
+      "https://proceedings.iclr.cc/paper_files/paper/2025/hash/871ac99fdc5282d0301934d23945ebaa-Abstract-Conference.html",
+      "https://arxiv.org/pdf/2409.12917"
+    ]
+  },
+  {
     "id": "kt:self-refine-iterative-refinement-with-self-feedback",
     "title": "Self-Refine: Iterative Refinement with Self-Feedback",
     "aliases": [
