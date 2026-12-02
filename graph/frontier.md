@@ -42,7 +42,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:efficient-memory-management-for-large-language-model-serving-with-pagedattention` | `kt:batching-and-paged-attention`, `kt:vllm` |
 | `kt:expectation-maximization` | `kt:hidden-markov-model`, `kt:unsupervised-learning` |
 | `kt:expected-sarsa` | `kt:sarsa`, `kt:sarsa` |
-| `kt:explainable-ai` | `kt:ai-ethics`, `kt:fairness-accountability-and-transparency` |
 | `kt:export-control-reform-act` | `kt:ai-chip-export-controls`, `kt:bureau-of-industry-and-security` |
 | `kt:fastertransformer` | `kt:orca-serving-system`, `kt:smoothquant` |
 | `kt:finetuned-language-models-are-zero-shot-learners` | `kt:zero-shot-prompting`, `kt:instruction-tuning` |
@@ -52,6 +51,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hugging-face-diffusers` | `kt:diffusion-model`, `kt:latent-diffusion-model` |
 | `kt:hugging-face-hub` | `kt:datasheets-for-datasets`, `kt:model-cards` |
 | `kt:induction-head` | `kt:mechanistic-interpretability`, `kt:in-context-learning` |
+| `kt:interpretability` | `kt:explainable-ai`, `kt:mechanistic-interpretability` |
 | `kt:inverted-index` | `kt:apache-lucene`, `kt:information-retrieval` |
 | `kt:iso-iec-27001` | `kt:iso-iec-42001`, `kt:iso-iec-42001` |
 | `kt:john-mccarthy` | `kt:artificial-intelligence`, `kt:dartmouth-workshop` |
@@ -305,7 +305,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:inspect-ai` | `kt:ai-evaluation` |
 | `kt:instruction-hierarchy` | `kt:prompt-injection` |
 | `kt:inter-annotator-agreement` | `kt:human-evaluation` |
-| `kt:interpretability` | `kt:mechanistic-interpretability` |
 | `kt:intriguing-properties-of-neural-networks` | `kt:adversarial-example` |
 | `kt:intrinsic-motivation` | `kt:exploration-exploitation` |
 | `kt:iso-31000` | `kt:ai-risk-management` |
@@ -347,6 +346,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:leiden-algorithm` | `kt:graphrag` |
 | `kt:lenet` | `kt:imagenet-and-alexnet` |
 | `kt:librispeech` | `kt:automatic-speech-recognition` |
+| `kt:lime` | `kt:explainable-ai` |
 | `kt:linear-mode-connectivity` | `kt:lottery-ticket-hypothesis` |
 | `kt:linear-probing` | `kt:fine-tuning` |
 | `kt:linear-programming` | `kt:mathematical-optimization` |
@@ -490,6 +490,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:serial-computing` | `kt:parallel-computing` |
 | `kt:sglang` | `kt:prefix-caching` |
 | `kt:sglang-efficient-execution-of-structured-language-model-programs` | `kt:prefix-caching` |
+| `kt:shap` | `kt:explainable-ai` |
 | `kt:show-and-tell-a-neural-image-caption-generator` | `kt:image-captioning` |
 | `kt:show-your-work-scratchpads-for-intermediate-computation-with-language-models` | `kt:scratchpad` |
 | `kt:singular-value-decomposition` | `kt:principal-component-analysis` |

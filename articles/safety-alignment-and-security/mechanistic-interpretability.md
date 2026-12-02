@@ -9,7 +9,7 @@ summary: >-
   and the circuits that compute with them, to give a causal, human-understandable account of model behaviour.
 maturity: emerging
 broader: [kt:interpretability]
-related: [kt:large-language-model, kt:artificial-neural-network, kt:in-context-learning, kt:hallucination, kt:chain-of-thought]
+related: [kt:large-language-model, kt:artificial-neural-network, kt:in-context-learning, kt:hallucination, kt:chain-of-thought, kt:explainable-ai]
 relations:
   - {predicate: enables, object: kt:ai-alignment}
   - {predicate: basedOn, object: kt:sparse-autoencoder}

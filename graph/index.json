@@ -2200,6 +2200,26 @@
     ]
   },
   {
+    "id": "kt:explainable-ai",
+    "title": "Explainable AI",
+    "aliases": [
+      "XAI",
+      "explainable artificial intelligence"
+    ],
+    "type": "Field",
+    "domain": "safety-alignment-and-security",
+    "file": "articles/safety-alignment-and-security/explainable-ai.md",
+    "created": "2026-12-02",
+    "maturity": "established",
+    "source_urls": [
+      "https://www.darpa.mil/research/programs/explainable-artificial-intelligence",
+      "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
+      "https://arxiv.org/abs/1602.04938",
+      "https://papers.nips.cc/paper/7062-a",
+      "https://arxiv.org/abs/1811.10154v3"
+    ]
+  },
+  {
     "id": "kt:exploration-exploitation",
     "title": "Exploration-exploitation dilemma",
     "aliases": [

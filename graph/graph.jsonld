@@ -22533,6 +22533,84 @@
       ]
     },
     {
+      "@id": "kt:explainable-ai",
+      "@type": "kto:Field",
+      "skos:prefLabel": "Explainable AI",
+      "skos:definition": "The field of methods and principles for making the outputs and processes of AI systems understandable to the people who build, use, regulate or are affected by them, through self-explaining models or post-hoc explanations such as feature attributions, local surrogates, counterfactuals and saliency maps.",
+      "kto:domain": "safety-alignment-and-security",
+      "dcterms:created": "2026-12-02",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Explainable Artificial Intelligence (XAI)",
+          "dcterms:publisher": "Defense Advanced Research Projects Agency (DARPA), program page",
+          "schema:url": "https://www.darpa.mil/research/programs/explainable-artificial-intelligence",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Four Principles of Explainable Artificial Intelligence (NISTIR 8312)",
+          "dcterms:publisher": "National Institute of Standards and Technology, September 2021 (Phillips, Hahn, Fontana et al.); doi:10.6028/NIST.IR.8312",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+          "dcterms:publisher": "arXiv:1602.04938 (Ribeiro, Singh, Guestrin), KDD 2016",
+          "schema:url": "https://arxiv.org/abs/1602.04938",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "A Unified Approach to Interpreting Model Predictions",
+          "dcterms:publisher": "Advances in Neural Information Processing Systems 30 (NIPS 2017) (Lundberg, Lee)",
+          "schema:url": "https://papers.nips.cc/paper/7062-a",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead",
+          "dcterms:publisher": "arXiv:1811.10154v3 (Rudin), 2019",
+          "schema:url": "https://arxiv.org/abs/1811.10154v3",
+          "kto:sourceType": "primary"
+        }
+      ],
+      "kto:file": "articles/safety-alignment-and-security/explainable-ai.md",
+      "skos:altLabel": [
+        "XAI",
+        "explainable artificial intelligence"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:machine-learning"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:interpretability"
+        },
+        {
+          "@id": "kt:ai-ethics"
+        },
+        {
+          "@id": "kt:fairness-accountability-and-transparency"
+        },
+        {
+          "@id": "kt:nist-ai-risk-management-framework"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:lime"
+        },
+        {
+          "@id": "kt:shap"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:mechanistic-interpretability"
+        }
+      ]
+    },
+    {
       "@id": "kt:goodharts-law",
       "@type": "kto:Concept",
       "skos:prefLabel": "Goodhart's law",
@@ -22859,6 +22937,9 @@
         },
         {
           "@id": "kt:chain-of-thought"
+        },
+        {
+          "@id": "kt:explainable-ai"
         }
       ],
       "kto:enables": [
