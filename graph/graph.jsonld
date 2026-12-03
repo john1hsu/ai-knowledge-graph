@@ -19977,6 +19977,90 @@
       ]
     },
     {
+      "@id": "kt:trust-region-policy-optimization",
+      "@type": "kto:Algorithm",
+      "skos:prefLabel": "Trust region policy optimization",
+      "skos:definition": "An on-policy policy-gradient algorithm that improves a policy by maximizing an importance-weighted surrogate advantage subject to a limit on the average KL divergence between the new and old policies, solved with conjugate gradient and a backtracking line search.",
+      "kto:domain": "reinforcement-learning",
+      "dcterms:created": "2026-12-03",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Trust Region Policy Optimization",
+          "dcterms:publisher": "ICML 2015, PMLR vol. 37, pp. 1889-1897 (Schulman, Levine, Abbeel, Jordan and Moritz)",
+          "schema:url": "https://proceedings.mlr.press/v37/schulman15.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Trust Region Policy Optimization (arXiv 1502.05477, full text)",
+          "dcterms:publisher": "Schulman, Levine, Moritz, Jordan and Abbeel (UC Berkeley), arXiv, 2015 (v5 2017)",
+          "schema:url": "https://arxiv.org/abs/1502.05477",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Trust Region Policy Optimization (ar5iv HTML rendering)",
+          "dcterms:publisher": "ar5iv rendering of arXiv 1502.05477",
+          "schema:url": "https://ar5iv.arxiv.org/html/1502.05477",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Spinning Up in Deep RL: Trust Region Policy Optimization",
+          "dcterms:publisher": "OpenAI",
+          "schema:url": "https://spinningup.openai.com/en/latest/algorithms/trpo.html",
+          "kto:sourceType": "lab-research"
+        },
+        {
+          "dcterms:title": "A Natural Policy Gradient",
+          "dcterms:publisher": "NIPS 2001, Advances in Neural Information Processing Systems 14 (Sham M. Kakade)",
+          "schema:url": "https://papers.nips.cc/paper/2073-a-natural-policy-gradient",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/reinforcement-learning/trust-region-policy-optimization.md",
+      "skos:altLabel": [
+        "TRPO"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:policy-gradient"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:actor-critic"
+        },
+        {
+          "@id": "kt:policy-iteration"
+        },
+        {
+          "@id": "kt:generalized-advantage-estimation"
+        },
+        {
+          "@id": "kt:deep-reinforcement-learning-from-human-preferences"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:uc-berkeley"
+        }
+      ],
+      "kto:basedOn": [
+        {
+          "@id": "kt:natural-policy-gradient"
+        }
+      ],
+      "kto:supersededBy": [
+        {
+          "@id": "kt:proximal-policy-optimization"
+        }
+      ],
+      "kto:evaluatedOn": [
+        {
+          "@id": "kt:arcade-learning-environment"
+        }
+      ]
+    },
+    {
       "@id": "kt:upper-confidence-bound",
       "@type": "kto:Algorithm",
       "skos:prefLabel": "Upper confidence bound",

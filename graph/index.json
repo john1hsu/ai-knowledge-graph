@@ -5993,6 +5993,25 @@
     ]
   },
   {
+    "id": "kt:trust-region-policy-optimization",
+    "title": "Trust region policy optimization",
+    "aliases": [
+      "TRPO"
+    ],
+    "type": "Algorithm",
+    "domain": "reinforcement-learning",
+    "file": "articles/reinforcement-learning/trust-region-policy-optimization.md",
+    "created": "2026-12-03",
+    "maturity": "established",
+    "source_urls": [
+      "https://proceedings.mlr.press/v37/schulman15.html",
+      "https://arxiv.org/abs/1502.05477",
+      "https://ar5iv.arxiv.org/html/1502.05477",
+      "https://spinningup.openai.com/en/latest/algorithms/trpo.html",
+      "https://papers.nips.cc/paper/2073-a-natural-policy-gradient"
+    ]
+  },
+  {
     "id": "kt:truthfulqa",
     "title": "TruthfulQA",
     "aliases": [

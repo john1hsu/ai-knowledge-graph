@@ -26,6 +26,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:allen-institute-for-ai` | `kt:commonsenseqa`, `kt:decomposed-prompting` |
 | `kt:alpha-beta-pruning` | `kt:deep-blue`, `kt:monte-carlo-tree-search` |
 | `kt:alphabet-inc` | `kt:google-deepmind`, `kt:google` |
+| `kt:arcade-learning-environment` | `kt:deep-q-network`, `kt:trust-region-policy-optimization` |
 | `kt:big-bench-hard` | `kt:big-bench`, `kt:program-aided-language-models` |
 | `kt:cifar-10` | `kt:image-classification`, `kt:adversarial-training` |
 | `kt:cityscapes` | `kt:instance-segmentation`, `kt:semantic-segmentation` |
@@ -46,6 +47,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:fastertransformer` | `kt:orca-serving-system`, `kt:smoothquant` |
 | `kt:finetuned-language-models-are-zero-shot-learners` | `kt:zero-shot-prompting`, `kt:instruction-tuning` |
 | `kt:finite-automaton` | `kt:a-logical-calculus-of-the-ideas-immanent-in-nervous-activity`, `kt:hidden-markov-model` |
+| `kt:generalized-advantage-estimation` | `kt:proximal-policy-optimization`, `kt:trust-region-policy-optimization` |
 | `kt:highway-network` | `kt:residual-connection`, `kt:residual-connection` |
 | `kt:hugging-face` | `kt:hugging-face-transformers`, `kt:hugging-face-trl` |
 | `kt:hugging-face-diffusers` | `kt:diffusion-model`, `kt:latent-diffusion-model` |
@@ -74,6 +76,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:neuro-symbolic-ai` | `kt:mrkl-systems`, `kt:symbolic-ai` |
 | `kt:nist` | `kt:nist-ai-risk-management-framework`, `kt:nist-generative-ai-profile` |
 | `kt:online-learning` | `kt:adagrad`, `kt:contextual-bandit` |
+| `kt:policy-iteration` | `kt:markov-decision-process`, `kt:trust-region-policy-optimization` |
 | `kt:post-training` | `kt:hugging-face-trl`, `kt:instruction-tuning` |
 | `kt:prefix-tuning` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning` |
 | `kt:princeton-university` | `kt:swe-agent`, `kt:swe-bench` |
@@ -91,7 +94,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:the-curious-case-of-neural-text-degeneration` | `kt:beam-search`, `kt:sampling-temperature-and-top-p` |
 | `kt:tokenization` | `kt:perplexity`, `kt:structured-output` |
 | `kt:transposed-convolution` | `kt:semantic-segmentation`, `kt:u-net` |
-| `kt:trust-region-policy-optimization` | `kt:proximal-policy-optimization`, `kt:deep-reinforcement-learning-from-human-preferences` |
+| `kt:uc-berkeley` | `kt:vllm`, `kt:trust-region-policy-optimization` |
 | `kt:vc-dimension` | `kt:empirical-risk-minimization`, `kt:statistical-learning-theory` |
 | `kt:vector-space-model` | `kt:information-retrieval`, `kt:tf-idf` |
 | `kt:vladimir-vapnik` | `kt:empirical-risk-minimization`, `kt:statistical-learning-theory` |
@@ -126,7 +129,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:applied-mathematics` | `kt:mathematical-optimization` |
 | `kt:approximation-by-superpositions-of-a-sigmoidal-function` | `kt:universal-approximation-theorem` |
 | `kt:aqua-rat` | `kt:program-induction-by-rationale-generation` |
-| `kt:arcade-learning-environment` | `kt:deep-q-network` |
 | `kt:arena-hard` | `kt:mt-bench` |
 | `kt:arithmetic-intensity` | `kt:gpu-computing` |
 | `kt:arthur-samuel` | `kt:machine-learning` |
@@ -265,7 +267,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:gelu` | `kt:activation-function` |
 | `kt:gemini` | `kt:google-deepmind` |
 | `kt:general-purpose-ai-model` | `kt:eu-ai-act` |
-| `kt:generalized-advantage-estimation` | `kt:proximal-policy-optimization` |
 | `kt:generative-adversarial-nets` | `kt:generative-adversarial-network` |
 | `kt:george-cybenko` | `kt:universal-approximation-theorem` |
 | `kt:george-polya` | `kt:allen-newell` |
@@ -399,6 +400,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:multi-task-learning` | `kt:transfer-learning` |
 | `kt:multimodal-learning` | `kt:vision-language-model` |
 | `kt:murray-campbell` | `kt:deep-blue` |
+| `kt:natural-policy-gradient` | `kt:trust-region-policy-optimization` |
 | `kt:negative-transfer` | `kt:transfer-learning` |
 | `kt:neocognitron` | `kt:convolutional-neural-network` |
 | `kt:netflix-prize` | `kt:recommender-system` |
@@ -436,7 +438,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:plackett-luce-model` | `kt:bradley-terry-model` |
 | `kt:playing-atari-with-deep-reinforcement-learning` | `kt:deep-q-network` |
 | `kt:policy-gradient-methods-for-reinforcement-learning-with-function-approximation` | `kt:policy-gradient` |
-| `kt:policy-iteration` | `kt:markov-decision-process` |
 | `kt:pregel` | `kt:langgraph` |
 | `kt:probabilistic-graphical-model` | `kt:conditional-random-field` |
 | `kt:product-quantization` | `kt:faiss` |
@@ -552,7 +553,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:turing-machine` | `kt:a-logical-calculus-of-the-ideas-immanent-in-nervous-activity` |
 | `kt:twin-delayed-ddpg` | `kt:double-q-learning` |
 | `kt:u-net-convolutional-networks-for-biomedical-image-segmentation` | `kt:u-net` |
-| `kt:uc-berkeley` | `kt:vllm` |
 | `kt:uk-ai-security-institute` | `kt:ai-safety-institutes` |
 | `kt:umap` | `kt:dimensionality-reduction` |
 | `kt:underfitting` | `kt:overfitting` |

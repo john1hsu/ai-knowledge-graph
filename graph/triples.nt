@@ -13961,6 +13961,31 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/triton-inference-server/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/triton-inference-server/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "lab-research" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/triton-inference-server/s6> <https://schema.org/url> "https://developer.nvidia.com/blog/optimize-ai-inference-performance-with-nvidia-full-stack-solutions" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s1> <http://purl.org/dc/terms/publisher> "ICML 2015, PMLR vol. 37, pp. 1889-1897 (Schulman, Levine, Abbeel, Jordan and Moritz)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s1> <http://purl.org/dc/terms/title> "Trust Region Policy Optimization" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s1> <https://schema.org/url> "https://proceedings.mlr.press/v37/schulman15.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s2> <http://purl.org/dc/terms/publisher> "Schulman, Levine, Moritz, Jordan and Abbeel (UC Berkeley), arXiv, 2015 (v5 2017)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s2> <http://purl.org/dc/terms/title> "Trust Region Policy Optimization (arXiv 1502.05477, full text)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s2> <https://schema.org/url> "https://arxiv.org/abs/1502.05477" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s3> <http://purl.org/dc/terms/publisher> "ar5iv rendering of arXiv 1502.05477" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s3> <http://purl.org/dc/terms/title> "Trust Region Policy Optimization (ar5iv HTML rendering)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s3> <https://schema.org/url> "https://ar5iv.arxiv.org/html/1502.05477" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s4> <http://purl.org/dc/terms/publisher> "OpenAI" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s4> <http://purl.org/dc/terms/title> "Spinning Up in Deep RL: Trust Region Policy Optimization" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "lab-research" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s4> <https://schema.org/url> "https://spinningup.openai.com/en/latest/algorithms/trpo.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s5> <http://purl.org/dc/terms/publisher> "NIPS 2001, Advances in Neural Information Processing Systems 14 (Sham M. Kakade)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s5> <http://purl.org/dc/terms/title> "A Natural Policy Gradient" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s5> <https://schema.org/url> "https://papers.nips.cc/paper/2073-a-natural-policy-gradient" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/truthfulqa/s1> <http://purl.org/dc/terms/publisher> "Proceedings of ACL 2022 (Volume 1: Long Papers), pp. 3214–3252 (Lin, Hilton, Evans)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/truthfulqa/s1> <http://purl.org/dc/terms/title> "TruthfulQA: Measuring How Models Mimic Human Falsehoods" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/truthfulqa/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
@@ -15180,6 +15205,28 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/triton-inference-server> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/triton-inference-server> <https://github.com/john1hsu/ai-knowledge-graph/ontology#partOf> <https://github.com/john1hsu/ai-knowledge-graph/id/nvidia-dynamo> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/triton-inference-server> <https://github.com/john1hsu/ai-knowledge-graph/ontology#runsOn> <https://github.com/john1hsu/ai-knowledge-graph/id/gpu-computing> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://purl.org/dc/terms/created> "2026-12-03" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Algorithm> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2000/01/rdf-schema#label> "Trust region policy optimization" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#altLabel> "TRPO" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/policy-gradient> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#definition> "An on-policy policy-gradient algorithm that improves a policy by maximizing an importance-weighted surrogate advantage subject to a limit on the average KL divergence between the new and old policies, solved with conjugate gradient and a backtracking line search." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#prefLabel> "Trust region policy optimization" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/actor-critic> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/deep-reinforcement-learning-from-human-preferences> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/generalized-advantage-estimation> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/policy-iteration> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/trust-region-policy-optimization/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <https://github.com/john1hsu/ai-knowledge-graph/ontology#basedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/natural-policy-gradient> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/uc-berkeley> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "reinforcement-learning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <https://github.com/john1hsu/ai-knowledge-graph/ontology#evaluatedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/arcade-learning-environment> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/trust-region-policy-optimization> <https://github.com/john1hsu/ai-knowledge-graph/ontology#supersededBy> <https://github.com/john1hsu/ai-knowledge-graph/id/proximal-policy-optimization> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/truthfulqa> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/truthfulqa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Benchmark> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/truthfulqa> <http://www.w3.org/2000/01/rdf-schema#label> "TruthfulQA" .
