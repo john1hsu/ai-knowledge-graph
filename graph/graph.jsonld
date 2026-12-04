@@ -21011,6 +21011,99 @@
       ]
     },
     {
+      "@id": "kt:inverted-index",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Inverted index",
+      "skos:definition": "The core data structure of keyword search engines: a dictionary of terms, each pointing to a postings list of the documents (and optionally positions) in which that term occurs, so a query can be answered by reading only the lists for its terms instead of scanning every document.",
+      "kto:domain": "retrieval-and-knowledge",
+      "dcterms:created": "2026-12-04",
+      "kto:maturity": "foundational",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "A first take at building an inverted index",
+          "dcterms:publisher": "Introduction to Information Retrieval, ch. 1.2, Cambridge University Press (2008), online edition, Stanford NLP Group",
+          "schema:url": "https://nlp.stanford.edu/IR-book/html/htmledition/a-first-take-at-building-an-inverted-index-1.html",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Postings file compression",
+          "dcterms:publisher": "Introduction to Information Retrieval, ch. 5.3, Cambridge University Press (2008), online edition, Stanford NLP Group",
+          "schema:url": "https://nlp.stanford.edu/IR-book/html/htmledition/postings-file-compression-1.html",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Variable byte codes",
+          "dcterms:publisher": "Introduction to Information Retrieval, ch. 5.3.1, Cambridge University Press (2008), online edition, Stanford NLP Group",
+          "schema:url": "https://nlp.stanford.edu/IR-book/html/htmledition/variable-byte-codes-1.html",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Index compression",
+          "dcterms:publisher": "Introduction to Information Retrieval, ch. 5, Cambridge University Press (2008), online edition, Stanford NLP Group",
+          "schema:url": "https://nlp.stanford.edu/IR-book/html/htmledition/index-compression-1.html",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Package org.apache.lucene.codecs.lucene104 (Lucene 10.4 file format)",
+          "dcterms:publisher": "Apache Lucene Core 10.5.0 API documentation",
+          "schema:url": "https://lucene.apache.org/core/10_5_0/core/org/apache/lucene/codecs/lucene104/package-summary.html",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Efficient query evaluation using a two-level retrieval process",
+          "dcterms:publisher": "Broder, Carmel, Herscovici, Soffer and Zien, CIKM 2003 (ACM), IBM Research publication page",
+          "schema:url": "https://research.ibm.com/publications/efficient-query-evaluation-using-a-two-level-retrieval-process",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Inverted files for text search engines",
+          "dcterms:publisher": "Justin Zobel and Alistair Moffat, ACM Computing Surveys 38(2), 1-55 (2006), RMIT University research repository record",
+          "schema:url": "https://research-repository.rmit.edu.au/articles/journal_contribution/Inverted_files_for_text_search_engines/27417441",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/retrieval-and-knowledge/inverted-index.md",
+      "skos:altLabel": [
+        "inverted file",
+        "postings file",
+        "inverted list index"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:information-retrieval"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tf-idf"
+        },
+        {
+          "@id": "kt:hybrid-search"
+        },
+        {
+          "@id": "kt:semantic-search"
+        },
+        {
+          "@id": "kt:vector-database"
+        }
+      ],
+      "kto:implementedIn": [
+        {
+          "@id": "kt:apache-lucene"
+        }
+      ],
+      "kto:usedIn": [
+        {
+          "@id": "kt:bm25"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:approximate-nearest-neighbor-search"
+        }
+      ]
+    },
+    {
       "@id": "kt:knowledge-graph",
       "@type": "kto:Concept",
       "skos:prefLabel": "Knowledge graph",

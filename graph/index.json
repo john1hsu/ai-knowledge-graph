@@ -3100,6 +3100,29 @@
     ]
   },
   {
+    "id": "kt:inverted-index",
+    "title": "Inverted index",
+    "aliases": [
+      "inverted file",
+      "postings file",
+      "inverted list index"
+    ],
+    "type": "Concept",
+    "domain": "retrieval-and-knowledge",
+    "file": "articles/retrieval-and-knowledge/inverted-index.md",
+    "created": "2026-12-04",
+    "maturity": "foundational",
+    "source_urls": [
+      "https://nlp.stanford.edu/IR-book/html/htmledition/a-first-take-at-building-an-inverted-index-1.html",
+      "https://nlp.stanford.edu/IR-book/html/htmledition/postings-file-compression-1.html",
+      "https://nlp.stanford.edu/IR-book/html/htmledition/variable-byte-codes-1.html",
+      "https://nlp.stanford.edu/IR-book/html/htmledition/index-compression-1.html",
+      "https://lucene.apache.org/core/10_5_0/core/org/apache/lucene/codecs/lucene104/package-summary.html",
+      "https://research.ibm.com/publications/efficient-query-evaluation-using-a-two-level-retrieval-process",
+      "https://research-repository.rmit.edu.au/articles/journal_contribution/Inverted_files_for_text_search_engines/27417441"
+    ]
+  },
+  {
     "id": "kt:iso-iec-42001",
     "title": "ISO/IEC 42001",
     "aliases": [

@@ -3702,6 +3702,31 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/instruction-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-trl> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/instruction-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/finetuned-language-models-are-zero-shot-learners> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/instruction-tuning> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://purl.org/dc/terms/created> "2026-12-04" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2000/01/rdf-schema#label> "Inverted index" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#altLabel> "inverted file" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#altLabel> "inverted list index" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#altLabel> "postings file" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/information-retrieval> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#definition> "The core data structure of keyword search engines: a dictionary of terms, each pointing to a postings list of the documents (and optionally positions) in which that term occurs, so a query can be answered by reading only the lists for its terms instead of scanning every document." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#prefLabel> "Inverted index" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/hybrid-search> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/semantic-search> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/tf-idf> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/vector-database> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s6> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s7> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <https://github.com/john1hsu/ai-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/ai-knowledge-graph/id/approximate-nearest-neighbor-search> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "retrieval-and-knowledge" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/apache-lucene> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "foundational" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/inverted-index> <https://github.com/john1hsu/ai-knowledge-graph/ontology#usedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/bm25> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/iso-iec-42001> <http://purl.org/dc/terms/created> "2026-11-14" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/iso-iec-42001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Policy> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/iso-iec-42001> <http://www.w3.org/2000/01/rdf-schema#label> "ISO/IEC 42001" .
@@ -10381,6 +10406,41 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/instruction-tuning/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/instruction-tuning/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/instruction-tuning/s6> <https://schema.org/url> "https://huggingface.co/docs/trl/sft_trainer" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s1> <http://purl.org/dc/terms/publisher> "Introduction to Information Retrieval, ch. 1.2, Cambridge University Press (2008), online edition, Stanford NLP Group" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s1> <http://purl.org/dc/terms/title> "A first take at building an inverted index" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s1> <https://schema.org/url> "https://nlp.stanford.edu/IR-book/html/htmledition/a-first-take-at-building-an-inverted-index-1.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s2> <http://purl.org/dc/terms/publisher> "Introduction to Information Retrieval, ch. 5.3, Cambridge University Press (2008), online edition, Stanford NLP Group" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s2> <http://purl.org/dc/terms/title> "Postings file compression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s2> <https://schema.org/url> "https://nlp.stanford.edu/IR-book/html/htmledition/postings-file-compression-1.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s3> <http://purl.org/dc/terms/publisher> "Introduction to Information Retrieval, ch. 5.3.1, Cambridge University Press (2008), online edition, Stanford NLP Group" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s3> <http://purl.org/dc/terms/title> "Variable byte codes" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s3> <https://schema.org/url> "https://nlp.stanford.edu/IR-book/html/htmledition/variable-byte-codes-1.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s4> <http://purl.org/dc/terms/publisher> "Introduction to Information Retrieval, ch. 5, Cambridge University Press (2008), online edition, Stanford NLP Group" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s4> <http://purl.org/dc/terms/title> "Index compression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s4> <https://schema.org/url> "https://nlp.stanford.edu/IR-book/html/htmledition/index-compression-1.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s5> <http://purl.org/dc/terms/publisher> "Apache Lucene Core 10.5.0 API documentation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s5> <http://purl.org/dc/terms/title> "Package org.apache.lucene.codecs.lucene104 (Lucene 10.4 file format)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s5> <https://schema.org/url> "https://lucene.apache.org/core/10_5_0/core/org/apache/lucene/codecs/lucene104/package-summary.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s6> <http://purl.org/dc/terms/publisher> "Broder, Carmel, Herscovici, Soffer and Zien, CIKM 2003 (ACM), IBM Research publication page" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s6> <http://purl.org/dc/terms/title> "Efficient query evaluation using a two-level retrieval process" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s6> <https://schema.org/url> "https://research.ibm.com/publications/efficient-query-evaluation-using-a-two-level-retrieval-process" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s7> <http://purl.org/dc/terms/publisher> "Justin Zobel and Alistair Moffat, ACM Computing Surveys 38(2), 1-55 (2006), RMIT University research repository record" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s7> <http://purl.org/dc/terms/title> "Inverted files for text search engines" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s7> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/inverted-index/s7> <https://schema.org/url> "https://research-repository.rmit.edu.au/articles/journal_contribution/Inverted_files_for_text_search_engines/27417441" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/iso-iec-42001/s1> <http://purl.org/dc/terms/publisher> "IEC Webstore (ISO/IEC JTC 1/SC 42), edition 1.0, 2023-12-18" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/iso-iec-42001/s1> <http://purl.org/dc/terms/title> "ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/iso-iec-42001/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .

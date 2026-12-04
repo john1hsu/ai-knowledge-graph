@@ -54,7 +54,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hugging-face-hub` | `kt:datasheets-for-datasets`, `kt:model-cards` |
 | `kt:induction-head` | `kt:mechanistic-interpretability`, `kt:in-context-learning` |
 | `kt:interpretability` | `kt:explainable-ai`, `kt:mechanistic-interpretability` |
-| `kt:inverted-index` | `kt:apache-lucene`, `kt:information-retrieval` |
 | `kt:iso-iec-27001` | `kt:iso-iec-42001`, `kt:iso-iec-42001` |
 | `kt:john-mccarthy` | `kt:artificial-intelligence`, `kt:dartmouth-workshop` |
 | `kt:judging-llm-as-a-judge-with-mt-bench-and-chatbot-arena` | `kt:llm-as-a-judge`, `kt:mt-bench` |
