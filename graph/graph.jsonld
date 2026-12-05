@@ -813,6 +813,101 @@
       ]
     },
     {
+      "@id": "kt:memgpt",
+      "@type": "kto:Architecture",
+      "skos:prefLabel": "MemGPT",
+      "skos:definition": "An agent architecture from UC Berkeley (Packer et al., 2023) that gives a language model the illusion of unbounded context by treating its prompt like an operating system's main memory and letting the model page information to and from external recall and archival stores through its own function calls.",
+      "kto:domain": "agents-and-tool-use",
+      "dcterms:created": "2026-12-05",
+      "kto:maturity": "emerging",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "MemGPT: Towards LLMs as Operating Systems",
+          "dcterms:publisher": "arXiv 2310.08560v2, 12 Feb 2024 (Packer, Wooders, Lin, Fang, Patil, Stoica, Gonzalez; UC Berkeley; authors' version)",
+          "schema:url": "https://arxiv.org/pdf/2310.08560",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "MemGPT: Building Persistent LLM Agents with Long-Term Memory",
+          "dcterms:publisher": "UC Berkeley Sky Computing Lab project page",
+          "schema:url": "https://sky.cs.berkeley.edu/project/memgpt/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "MemGPT Is Now Part of Letta",
+          "dcterms:publisher": "Letta blog, 23 Sep 2024 (Charles Packer and Sarah Wooders)",
+          "schema:url": "https://letta.com/blog/memgpt-and-letta",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Memory Blocks: The Key to Agentic Context Management",
+          "dcterms:publisher": "Letta blog, 14 May 2025",
+          "schema:url": "https://letta.com/blog/memory-blocks",
+          "kto:sourceType": "community"
+        },
+        {
+          "dcterms:title": "Letta, one of UC Berkeley's most anticipated AI startups, has just come out of stealth",
+          "dcterms:publisher": "TechCrunch, 23 Sep 2024 (Julie Bort)",
+          "schema:url": "https://techcrunch.com/2024/09/23/letta-one-of-uc-berkeleys-most-anticipated-ai-startups-has-just-come-out-of-stealth",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/agents-and-tool-use/memgpt.md",
+      "skos:altLabel": [
+        "MemoryGPT",
+        "MemGPT: Towards LLMs as Operating Systems",
+        "LLM OS memory architecture",
+        "virtual context management"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:agent-memory"
+        },
+        {
+          "@id": "kt:ai-agent"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:context-window"
+        },
+        {
+          "@id": "kt:retrieval-augmented-generation"
+        },
+        {
+          "@id": "kt:generative-agents-interactive-simulacra-of-human-behavior"
+        },
+        {
+          "@id": "kt:reflexion"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:memgpt-towards-llms-as-operating-systems"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:uc-berkeley"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:tool-use"
+        }
+      ],
+      "kto:implementedIn": [
+        {
+          "@id": "kt:letta"
+        }
+      ],
+      "kto:evaluatedOn": [
+        {
+          "@id": "kt:multi-session-chat"
+        }
+      ]
+    },
+    {
       "@id": "kt:model-context-protocol",
       "@type": "kto:Tool",
       "skos:prefLabel": "Model Context Protocol",

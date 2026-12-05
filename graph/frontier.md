@@ -23,6 +23,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:lora` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
 | `kt:physical-symbol-system-hypothesis` | `kt:allen-newell`, `kt:heuristic-search`, `kt:symbolic-ai` |
 | `kt:post-training-quantization` | `kt:awq`, `kt:gptq`, `kt:smoothquant` |
+| `kt:uc-berkeley` | `kt:memgpt`, `kt:vllm`, `kt:trust-region-policy-optimization` |
 | `kt:allen-institute-for-ai` | `kt:commonsenseqa`, `kt:decomposed-prompting` |
 | `kt:alpha-beta-pruning` | `kt:deep-blue`, `kt:monte-carlo-tree-search` |
 | `kt:alphabet-inc` | `kt:google-deepmind`, `kt:google` |
@@ -93,7 +94,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:the-curious-case-of-neural-text-degeneration` | `kt:beam-search`, `kt:sampling-temperature-and-top-p` |
 | `kt:tokenization` | `kt:perplexity`, `kt:structured-output` |
 | `kt:transposed-convolution` | `kt:semantic-segmentation`, `kt:u-net` |
-| `kt:uc-berkeley` | `kt:vllm`, `kt:trust-region-policy-optimization` |
 | `kt:vc-dimension` | `kt:empirical-risk-minimization`, `kt:statistical-learning-theory` |
 | `kt:vector-space-model` | `kt:information-retrieval`, `kt:tf-idf` |
 | `kt:vladimir-vapnik` | `kt:empirical-risk-minimization`, `kt:statistical-learning-theory` |
@@ -345,6 +345,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:least-to-most-prompting-enables-complex-reasoning-in-large-language-models` | `kt:least-to-most-prompting` |
 | `kt:leiden-algorithm` | `kt:graphrag` |
 | `kt:lenet` | `kt:imagenet-and-alexnet` |
+| `kt:letta` | `kt:memgpt` |
 | `kt:librispeech` | `kt:automatic-speech-recognition` |
 | `kt:lime` | `kt:explainable-ai` |
 | `kt:linear-mode-connectivity` | `kt:lottery-ticket-hypothesis` |
@@ -372,7 +373,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:maximum-entropy-markov-model` | `kt:conditional-random-field` |
 | `kt:mbpp` | `kt:humaneval` |
 | `kt:megatron-lm-training-multi-billion-parameter-language-models-using-model-parallelism` | `kt:tensor-parallelism` |
-| `kt:memgpt` | `kt:agent-memory` |
+| `kt:memgpt-towards-llms-as-operating-systems` | `kt:memgpt` |
 | `kt:memory-wall` | `kt:high-bandwidth-memory` |
 | `kt:message-passing-interface` | `kt:parallel-computing` |
 | `kt:message-understanding-conference-6` | `kt:named-entity-recognition` |
@@ -396,6 +397,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:ms-marco` | `kt:reranking` |
 | `kt:mteb` | `kt:beir` |
 | `kt:multi-agent-debate` | `kt:self-correction` |
+| `kt:multi-session-chat` | `kt:memgpt` |
 | `kt:multi-task-learning` | `kt:transfer-learning` |
 | `kt:multimodal-learning` | `kt:vision-language-model` |
 | `kt:murray-campbell` | `kt:deep-blue` |

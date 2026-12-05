@@ -4390,6 +4390,33 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/mechanistic-interpretability> <https://github.com/john1hsu/ai-knowledge-graph/ontology#enables> <https://github.com/john1hsu/ai-knowledge-graph/id/ai-alignment> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/mechanistic-interpretability> <https://github.com/john1hsu/ai-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/ai-knowledge-graph/id/induction-head> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/mechanistic-interpretability> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "emerging" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Architecture> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2000/01/rdf-schema#label> "MemGPT" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#altLabel> "LLM OS memory architecture" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#altLabel> "MemGPT: Towards LLMs as Operating Systems" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#altLabel> "MemoryGPT" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#altLabel> "virtual context management" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/agent-memory> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/ai-agent> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#definition> "An agent architecture from UC Berkeley (Packer et al., 2023) that gives a language model the illusion of unbounded context by treating its prompt like an operating system's main memory and letting the model page information to and from external recall and archival stores through its own function calls." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#prefLabel> "MemGPT" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/context-window> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/generative-agents-interactive-simulacra-of-human-behavior> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/reflexion> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/retrieval-augmented-generation> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/uc-berkeley> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <https://github.com/john1hsu/ai-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/ai-knowledge-graph/id/tool-use> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "agents-and-tool-use" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <https://github.com/john1hsu/ai-knowledge-graph/ontology#evaluatedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/multi-session-chat> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/letta> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/memgpt-towards-llms-as-operating-systems> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/memgpt> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "emerging" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/mlops> <http://purl.org/dc/terms/created> "2026-10-30" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/mlops> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Paradigm> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/mlops> <http://www.w3.org/2000/01/rdf-schema#label> "MLOps" .
@@ -11141,6 +11168,31 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/mechanistic-interpretability/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/mechanistic-interpretability/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "lab-research" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/mechanistic-interpretability/s6> <https://schema.org/url> "https://transformer-circuits.pub/2025/attribution-graphs/biology.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s1> <http://purl.org/dc/terms/publisher> "arXiv 2310.08560v2, 12 Feb 2024 (Packer, Wooders, Lin, Fang, Patil, Stoica, Gonzalez; UC Berkeley; authors' version)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s1> <http://purl.org/dc/terms/title> "MemGPT: Towards LLMs as Operating Systems" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s1> <https://schema.org/url> "https://arxiv.org/pdf/2310.08560" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s2> <http://purl.org/dc/terms/publisher> "UC Berkeley Sky Computing Lab project page" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s2> <http://purl.org/dc/terms/title> "MemGPT: Building Persistent LLM Agents with Long-Term Memory" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s2> <https://schema.org/url> "https://sky.cs.berkeley.edu/project/memgpt/" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s3> <http://purl.org/dc/terms/publisher> "Letta blog, 23 Sep 2024 (Charles Packer and Sarah Wooders)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s3> <http://purl.org/dc/terms/title> "MemGPT Is Now Part of Letta" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s3> <https://schema.org/url> "https://letta.com/blog/memgpt-and-letta" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s4> <http://purl.org/dc/terms/publisher> "Letta blog, 14 May 2025" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s4> <http://purl.org/dc/terms/title> "Memory Blocks: The Key to Agentic Context Management" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "community" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s4> <https://schema.org/url> "https://letta.com/blog/memory-blocks" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s5> <http://purl.org/dc/terms/publisher> "TechCrunch, 23 Sep 2024 (Julie Bort)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s5> <http://purl.org/dc/terms/title> "Letta, one of UC Berkeley's most anticipated AI startups, has just come out of stealth" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "news" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/memgpt/s5> <https://schema.org/url> "https://techcrunch.com/2024/09/23/letta-one-of-uc-berkeleys-most-anticipated-ai-startups-has-just-come-out-of-stealth" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/mlops/s1> <http://purl.org/dc/terms/publisher> "NeurIPS 2015 (Sculley et al., Google)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/mlops/s1> <http://purl.org/dc/terms/title> "Hidden Technical Debt in Machine Learning Systems" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/mlops/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
