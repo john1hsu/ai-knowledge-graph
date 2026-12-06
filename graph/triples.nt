@@ -14603,6 +14603,31 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/yolo/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/yolo/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/yolo/s5> <https://schema.org/url> "https://docs.ultralytics.com/models/yolo26/" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s1> <http://purl.org/dc/terms/publisher> "arXiv:1910.02054 (Rajbhandari, Rasley, Ruwase, He; Microsoft)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s1> <http://purl.org/dc/terms/title> "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s1> <https://schema.org/url> "https://arxiv.org/abs/1910.02054" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s2> <http://purl.org/dc/terms/publisher> "ar5iv rendering of arXiv:1910.02054v3" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s2> <http://purl.org/dc/terms/title> "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models (full text)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s2> <https://schema.org/url> "https://ar5iv.labs.arxiv.org/html/1910.02054" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s3> <http://purl.org/dc/terms/publisher> "SC20 Proceedings (International Conference for High Performance Computing, Networking, Storage, and Analysis)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s3> <http://purl.org/dc/terms/title> "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s3> <https://schema.org/url> "https://sc20.supercomputing.org/proceedings/tech_paper/tech_paper_pages/pap379.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s4> <http://purl.org/dc/terms/publisher> "DeepSpeed documentation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s4> <http://purl.org/dc/terms/title> "Zero Redundancy Optimizer (tutorial)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s4> <https://schema.org/url> "https://www.deepspeed.ai/tutorials/zero/" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s5> <http://purl.org/dc/terms/publisher> "Microsoft Research" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s5> <http://purl.org/dc/terms/title> "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models (publication page)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "lab-research" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s5> <https://schema.org/url> "https://www.microsoft.com/en-us/research/publication/zero-memory-optimizations-toward-training-trillion-parameter-models/" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-shot-learning/s1> <http://purl.org/dc/terms/publisher> "NIPS 2009, Advances in Neural Information Processing Systems 22 (Palatucci, Pomerleau, Hinton and Mitchell)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-shot-learning/s1> <http://purl.org/dc/terms/title> "Zero-shot Learning with Semantic Output Codes" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-shot-learning/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
@@ -15840,6 +15865,34 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/yolo> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/you-only-look-once-unified-real-time-object-detection> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/yolo> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/yolo> <https://github.com/john1hsu/ai-knowledge-graph/ontology#usedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/autonomous-driving> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://purl.org/dc/terms/created> "2026-12-06" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Technique> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2000/01/rdf-schema#label> "Zero Redundancy Optimizer" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#altLabel> "DeepSpeed ZeRO" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#altLabel> "ZeRO" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#altLabel> "ZeRO-DP" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/data-parallelism> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/distributed-training> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#definition> "A family of memory optimizations for data-parallel training, introduced by Microsoft researchers in 2019, that partitions optimizer states, gradients and finally parameters across devices instead of replicating them, so each device stores only a slice of the model state while keeping data-parallel compute and communication efficiency." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#prefLabel> "Zero Redundancy Optimizer" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/activation-checkpointing> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/adam-optimizer> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/mixed-precision-training> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/pipeline-parallelism> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/tensor-parallelism> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/zero-redundancy-optimizer/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/ai-knowledge-graph/id/model-parallelism> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/microsoft-research> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "ai-infrastructure-and-mlops" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#enables> <https://github.com/john1hsu/ai-knowledge-graph/id/large-language-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#extends> <https://github.com/john1hsu/ai-knowledge-graph/id/data-parallelism> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/deepspeed> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/zero-memory-optimizations-toward-training-trillion-parameter-models> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/zero-redundancy-optimizer> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/zero-shot-learning> <http://purl.org/dc/terms/created> "2026-11-18" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/zero-shot-learning> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Paradigm> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/zero-shot-learning> <http://www.w3.org/2000/01/rdf-schema#label> "Zero-shot learning" .

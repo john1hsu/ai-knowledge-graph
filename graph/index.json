@@ -6470,6 +6470,27 @@
     ]
   },
   {
+    "id": "kt:zero-redundancy-optimizer",
+    "title": "Zero Redundancy Optimizer",
+    "aliases": [
+      "ZeRO",
+      "ZeRO-DP",
+      "DeepSpeed ZeRO"
+    ],
+    "type": "Technique",
+    "domain": "ai-infrastructure-and-mlops",
+    "file": "articles/ai-infrastructure-and-mlops/zero-redundancy-optimizer.md",
+    "created": "2026-12-06",
+    "maturity": "established",
+    "source_urls": [
+      "https://arxiv.org/abs/1910.02054",
+      "https://ar5iv.labs.arxiv.org/html/1910.02054",
+      "https://sc20.supercomputing.org/proceedings/tech_paper/tech_paper_pages/pap379.html",
+      "https://www.deepspeed.ai/tutorials/zero/",
+      "https://www.microsoft.com/en-us/research/publication/zero-memory-optimizations-toward-training-trillion-parameter-models/"
+    ]
+  },
+  {
     "id": "kt:zero-shot-learning",
     "title": "Zero-shot learning",
     "aliases": [

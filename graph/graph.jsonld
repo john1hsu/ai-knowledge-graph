@@ -5401,6 +5401,108 @@
       ]
     },
     {
+      "@id": "kt:zero-redundancy-optimizer",
+      "@type": "kto:Technique",
+      "skos:prefLabel": "Zero Redundancy Optimizer",
+      "skos:definition": "A family of memory optimizations for data-parallel training, introduced by Microsoft researchers in 2019, that partitions optimizer states, gradients and finally parameters across devices instead of replicating them, so each device stores only a slice of the model state while keeping data-parallel compute and communication efficiency.",
+      "kto:domain": "ai-infrastructure-and-mlops",
+      "dcterms:created": "2026-12-06",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+          "dcterms:publisher": "arXiv:1910.02054 (Rajbhandari, Rasley, Ruwase, He; Microsoft)",
+          "schema:url": "https://arxiv.org/abs/1910.02054",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models (full text)",
+          "dcterms:publisher": "ar5iv rendering of arXiv:1910.02054v3",
+          "schema:url": "https://ar5iv.labs.arxiv.org/html/1910.02054",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+          "dcterms:publisher": "SC20 Proceedings (International Conference for High Performance Computing, Networking, Storage, and Analysis)",
+          "schema:url": "https://sc20.supercomputing.org/proceedings/tech_paper/tech_paper_pages/pap379.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Zero Redundancy Optimizer (tutorial)",
+          "dcterms:publisher": "DeepSpeed documentation",
+          "schema:url": "https://www.deepspeed.ai/tutorials/zero/",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models (publication page)",
+          "dcterms:publisher": "Microsoft Research",
+          "schema:url": "https://www.microsoft.com/en-us/research/publication/zero-memory-optimizations-toward-training-trillion-parameter-models/",
+          "kto:sourceType": "lab-research"
+        }
+      ],
+      "kto:file": "articles/ai-infrastructure-and-mlops/zero-redundancy-optimizer.md",
+      "skos:altLabel": [
+        "ZeRO",
+        "ZeRO-DP",
+        "DeepSpeed ZeRO"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:distributed-training"
+        },
+        {
+          "@id": "kt:data-parallelism"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:tensor-parallelism"
+        },
+        {
+          "@id": "kt:pipeline-parallelism"
+        },
+        {
+          "@id": "kt:activation-checkpointing"
+        },
+        {
+          "@id": "kt:adam-optimizer"
+        },
+        {
+          "@id": "kt:mixed-precision-training"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:zero-memory-optimizations-toward-training-trillion-parameter-models"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:microsoft-research"
+        }
+      ],
+      "kto:implementedIn": [
+        {
+          "@id": "kt:deepspeed"
+        }
+      ],
+      "kto:extends": [
+        {
+          "@id": "kt:data-parallelism"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:model-parallelism"
+        }
+      ],
+      "kto:enables": [
+        {
+          "@id": "kt:large-language-model"
+        }
+      ]
+    },
+    {
       "@id": "kt:an-image-is-worth-16x16-words",
       "@type": "kto:Work",
       "skos:prefLabel": "An Image Is Worth 16x16 Words: Transformers for Image Recognition at Scale",

@@ -4,15 +4,14 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:zero-redundancy-optimizer` | `kt:data-parallelism`, `kt:distributed-training`, `kt:pipeline-parallelism`, `kt:tensor-parallelism`, `kt:activation-checkpointing` |
+| `kt:microsoft-research` | `kt:alfworld`, `kt:autogen`, `kt:zero-redundancy-optimizer`, `kt:residual-connection`, `kt:graphrag` |
+| `kt:model-parallelism` | `kt:data-parallelism`, `kt:parallel-computing`, `kt:pipeline-parallelism`, `kt:tensor-parallelism`, `kt:zero-redundancy-optimizer` |
 | `kt:agentic-systems` | `kt:agentic-workflow`, `kt:autogen`, `kt:langgraph`, `kt:multi-agent-systems` |
 | `kt:anthropic` | `kt:model-context-protocol`, `kt:openai`, `kt:responsible-scaling-policy`, `kt:constitutional-ai` |
 | `kt:automated-planning` | `kt:planning-in-llms`, `kt:general-problem-solver`, `kt:heuristic-search`, `kt:knowledge-representation` |
 | `kt:logistic-regression` | `kt:conditional-random-field`, `kt:empirical-risk-minimization`, `kt:loss-function`, `kt:bradley-terry-model` |
 | `kt:markov-chain` | `kt:hidden-markov-model`, `kt:markov-decision-process`, `kt:markov-decision-process`, `kt:language-model` |
 | `kt:meta-ai` | `kt:toolformer`, `kt:pytorch`, `kt:mask-r-cnn`, `kt:faiss` |
-| `kt:microsoft-research` | `kt:alfworld`, `kt:autogen`, `kt:residual-connection`, `kt:graphrag` |
-| `kt:model-parallelism` | `kt:data-parallelism`, `kt:parallel-computing`, `kt:pipeline-parallelism`, `kt:tensor-parallelism` |
 | `kt:r-cnn` | `kt:faster-r-cnn`, `kt:mask-r-cnn`, `kt:pascal-voc`, `kt:yolo` |
 | `kt:support-vector-machine` | `kt:perceptron`, `kt:empirical-risk-minimization`, `kt:loss-function`, `kt:statistical-learning-theory` |
 | `kt:all-reduce` | `kt:data-parallelism`, `kt:distributed-training`, `kt:tensor-parallelism` |
@@ -67,6 +66,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:medical-image-analysis` | `kt:semantic-segmentation`, `kt:u-net` |
 | `kt:membership-inference-attack` | `kt:benchmark-contamination`, `kt:model-extraction` |
 | `kt:mini-swe-agent` | `kt:swe-agent`, `kt:swe-agent` |
+| `kt:mixed-precision-training` | `kt:tensor-cores`, `kt:zero-redundancy-optimizer` |
 | `kt:model-compression-caruana-2006` | `kt:model-compression`, `kt:knowledge-distillation` |
 | `kt:momentum` | `kt:rmsprop`, `kt:stochastic-gradient-descent` |
 | `kt:monte-carlo-methods` | `kt:monte-carlo-tree-search`, `kt:temporal-difference-learning` |
@@ -205,6 +205,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:deep-residual-learning-for-image-recognition` | `kt:residual-connection` |
 | `kt:deep-thought-chess-computer` | `kt:deep-blue` |
 | `kt:deep-unsupervised-learning-using-nonequilibrium-thermodynamics` | `kt:diffusion-model` |
+| `kt:deepspeed` | `kt:zero-redundancy-optimizer` |
 | `kt:deformable-part-model` | `kt:pascal-voc` |
 | `kt:delving-deep-into-rectifiers` | `kt:weight-initialization` |
 | `kt:dense-passage-retrieval` | `kt:hybrid-search` |
@@ -386,7 +387,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:min-p-sampling` | `kt:sampling-temperature-and-top-p` |
 | `kt:minds-brains-and-programs` | `kt:chinese-room-argument` |
 | `kt:mistral-7b` | `kt:grouped-query-attention` |
-| `kt:mixed-precision-training` | `kt:tensor-cores` |
 | `kt:mixup` | `kt:empirical-risk-minimization` |
 | `kt:mlflow` | `kt:mlops` |
 | `kt:mmlu-pro` | `kt:mmlu` |
@@ -579,4 +579,5 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:william-r-thompson` | `kt:thompson-sampling` |
 | `kt:yann-lecun` | `kt:convolutional-neural-network` |
 | `kt:you-only-look-once-unified-real-time-object-detection` | `kt:yolo` |
+| `kt:zero-memory-optimizations-toward-training-trillion-parameter-models` | `kt:zero-redundancy-optimizer` |
 | `kt:zero-shot-learning-with-semantic-output-codes` | `kt:zero-shot-learning` |
