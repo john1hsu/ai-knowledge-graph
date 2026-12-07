@@ -4810,6 +4810,33 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/multi-query-attention> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-transformers> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/multi-query-attention> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/fast-transformer-decoding-one-write-head-is-all-you-need> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/multi-query-attention> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://purl.org/dc/terms/created> "2026-12-07" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2000/01/rdf-schema#label> "MYCIN" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#altLabel> "MYCIN consultation program" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#altLabel> "MYCIN expert system" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#altLabel> "Mycin" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/expert-systems> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/symbolic-ai> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#definition> "A rule-based consultation program built at Stanford's Heuristic Programming Project in the early 1970s by Edward Shortliffe, Bruce Buchanan, Stanley Cohen and colleagues to advise physicians on antimicrobial therapy for serious infections; it combined goal-directed (backward-chaining) inference, certainty factors and an explanation facility, and became the archetypal medical expert system." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#prefLabel> "MYCIN" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/explainable-ai> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/inference-engine> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/knowledge-base> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/knowledge-representation> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/bruce-buchanan> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/edward-shortliffe> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "ai-history" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#followedBy> <https://github.com/john1hsu/ai-knowledge-graph/id/emycin> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#hasPart> <https://github.com/john1hsu/ai-knowledge-graph/id/certainty-factor-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/computer-based-medical-consultations-mycin> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "historical" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/mycin> <https://github.com/john1hsu/ai-knowledge-graph/ontology#precededBy> <https://github.com/john1hsu/ai-knowledge-graph/id/dendral> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/named-entity-recognition> <http://purl.org/dc/terms/created> "2026-11-15" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/named-entity-recognition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Application> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/named-entity-recognition> <http://www.w3.org/2000/01/rdf-schema#label> "Named-entity recognition" .
@@ -11573,6 +11600,31 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/multi-query-attention/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/multi-query-attention/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/multi-query-attention/s5> <https://schema.org/url> "https://huggingface.co/docs/transformers/llm_tutorial_optimization" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s1> <http://purl.org/dc/terms/publisher> "B. G. Buchanan and E. H. Shortliffe (eds.), Addison-Wesley, 1984; author-hosted at Columbia University DBMI" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s1> <http://purl.org/dc/terms/title> "The Context of the MYCIN Experiments (Chapter 1 of Rule-Based Expert Systems: The MYCIN Experiments of the Stanford Heuristic Programming Project)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s1> <https://schema.org/url> "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-01.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s2> <http://purl.org/dc/terms/publisher> "E. H. Shortliffe and B. G. Buchanan, Mathematical Biosciences 23:351–379 (1975), reprinted as Chapter 11 of the MYCIN book" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s2> <http://purl.org/dc/terms/title> "A Model of Inexact Reasoning in Medicine" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s2> <https://schema.org/url> "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-11.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s3> <http://purl.org/dc/terms/publisher> "V. L. Yu, L. M. Fagan, S. W. Bennett, W. J. Clancey et al., JAMA 242:1279–1282 (1979), reprinted as Chapter 31 of the MYCIN book" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s3> <http://purl.org/dc/terms/title> "An Evaluation of MYCIN's Advice" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s3> <https://schema.org/url> "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-31.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s4> <http://purl.org/dc/terms/publisher> "E. H. Shortliffe, Elsevier, 1976 (book version of his 1975 Stanford PhD dissertation); Columbia DBMI book page" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s4> <http://purl.org/dc/terms/title> "Computer-Based Medical Consultations: MYCIN" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s4> <https://schema.org/url> "https://impact.dbmi.columbia.edu/shortliffe/Shortliffe-1976/MYCIN%20thesis%20Book.htm" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s5> <http://purl.org/dc/terms/publisher> "David Heckerman, Encyclopedia of Artificial Intelligence, 2nd ed., 1992, pp. 131–138 (Microsoft Research publication page)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s5> <http://purl.org/dc/terms/title> "The Certainty-Factor Model" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "lab-research" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/mycin/s5> <https://schema.org/url> "https://www.microsoft.com/en-us/research/publication/certainty-factor-model/" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/named-entity-recognition/s1> <http://purl.org/dc/terms/publisher> "Proceedings of COLING 1996, ACL Anthology C96-1079 (Grishman and Sundheim)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/named-entity-recognition/s1> <http://purl.org/dc/terms/title> "Message Understanding Conference-6: A Brief History" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/named-entity-recognition/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .

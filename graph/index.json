@@ -4025,6 +4025,27 @@
     ]
   },
   {
+    "id": "kt:mycin",
+    "title": "MYCIN",
+    "aliases": [
+      "Mycin",
+      "MYCIN expert system",
+      "MYCIN consultation program"
+    ],
+    "type": "Model",
+    "domain": "ai-history",
+    "file": "articles/ai-history/mycin.md",
+    "created": "2026-12-07",
+    "maturity": "historical",
+    "source_urls": [
+      "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-01.pdf",
+      "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-11.pdf",
+      "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-31.pdf",
+      "https://impact.dbmi.columbia.edu/shortliffe/Shortliffe-1976/MYCIN%20thesis%20Book.htm",
+      "https://www.microsoft.com/en-us/research/publication/certainty-factor-model/"
+    ]
+  },
+  {
     "id": "kt:named-entity-recognition",
     "title": "Named-entity recognition",
     "aliases": [

@@ -19,6 +19,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:autonomous-driving` | `kt:object-detection`, `kt:semantic-segmentation`, `kt:yolo` |
 | `kt:herbert-a-simon` | `kt:allen-newell`, `kt:general-problem-solver`, `kt:logic-theorist` |
 | `kt:hugging-face-peft` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
+| `kt:knowledge-base` | `kt:dendral`, `kt:expert-systems`, `kt:mycin` |
 | `kt:lora` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
 | `kt:physical-symbol-system-hypothesis` | `kt:allen-newell`, `kt:heuristic-search`, `kt:symbolic-ai` |
 | `kt:post-training-quantization` | `kt:awq`, `kt:gptq`, `kt:smoothquant` |
@@ -28,6 +29,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:alphabet-inc` | `kt:google-deepmind`, `kt:google` |
 | `kt:arcade-learning-environment` | `kt:deep-q-network`, `kt:trust-region-policy-optimization` |
 | `kt:big-bench-hard` | `kt:big-bench`, `kt:program-aided-language-models` |
+| `kt:bruce-buchanan` | `kt:dendral`, `kt:mycin` |
 | `kt:cifar-10` | `kt:image-classification`, `kt:adversarial-training` |
 | `kt:cityscapes` | `kt:instance-segmentation`, `kt:semantic-segmentation` |
 | `kt:cliff-shaw` | `kt:general-problem-solver`, `kt:logic-theorist` |
@@ -53,11 +55,11 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hugging-face-diffusers` | `kt:diffusion-model`, `kt:latent-diffusion-model` |
 | `kt:hugging-face-hub` | `kt:datasheets-for-datasets`, `kt:model-cards` |
 | `kt:induction-head` | `kt:mechanistic-interpretability`, `kt:in-context-learning` |
+| `kt:inference-engine` | `kt:expert-systems`, `kt:mycin` |
 | `kt:interpretability` | `kt:explainable-ai`, `kt:mechanistic-interpretability` |
 | `kt:iso-iec-27001` | `kt:iso-iec-42001`, `kt:iso-iec-42001` |
 | `kt:john-mccarthy` | `kt:artificial-intelligence`, `kt:dartmouth-workshop` |
 | `kt:judging-llm-as-a-judge-with-mt-bench-and-chatbot-arena` | `kt:llm-as-a-judge`, `kt:mt-bench` |
-| `kt:knowledge-base` | `kt:dendral`, `kt:expert-systems` |
 | `kt:latent-semantic-analysis` | `kt:glove`, `kt:semantic-search` |
 | `kt:llm-int8` | `kt:smoothquant`, `kt:smoothquant` |
 | `kt:lmsys` | `kt:chatbot-arena`, `kt:mt-bench` |
@@ -71,7 +73,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:momentum` | `kt:rmsprop`, `kt:stochastic-gradient-descent` |
 | `kt:monte-carlo-methods` | `kt:monte-carlo-tree-search`, `kt:temporal-difference-learning` |
 | `kt:muzero` | `kt:alphazero`, `kt:monte-carlo-tree-search` |
-| `kt:mycin` | `kt:dendral`, `kt:expert-systems` |
 | `kt:n-gram-language-model` | `kt:a-neural-probabilistic-language-model`, `kt:language-model` |
 | `kt:neuro-symbolic-ai` | `kt:mrkl-systems`, `kt:symbolic-ai` |
 | `kt:nist` | `kt:nist-ai-risk-management-framework`, `kt:nist-generative-ai-profile` |
@@ -153,11 +154,11 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:bleu-a-method-for-automatic-evaluation-of-machine-translation` | `kt:bleu` |
 | `kt:boltzmann-machine` | `kt:geoffrey-hinton` |
 | `kt:boosting` | `kt:ensemble-methods` |
-| `kt:bruce-buchanan` | `kt:dendral` |
 | `kt:calibrate-before-use-improving-few-shot-performance-of-language-models` | `kt:contextual-calibration` |
 | `kt:campbells-law` | `kt:goodharts-law` |
 | `kt:carnegie-mellon-university` | `kt:webarena` |
 | `kt:center-for-ai-standards-and-innovation` | `kt:ai-safety-institutes` |
+| `kt:certainty-factor-model` | `kt:mycin` |
 | `kt:chain-of-thought-faithfulness` | `kt:reasoning-models` |
 | `kt:chain-of-thought-prompting-elicits-reasoning-in-large-language-models` | `kt:chain-of-thought` |
 | `kt:charles-goodhart` | `kt:goodharts-law` |
@@ -177,6 +178,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:commonsenseqa-a-question-answering-challenge-targeting-commonsense-knowledge` | `kt:commonsenseqa` |
 | `kt:compositional-generalization` | `kt:least-to-most-prompting` |
 | `kt:compositional-questions-do-not-necessitate-multi-hop-reasoning` | `kt:hotpotqa` |
+| `kt:computer-based-medical-consultations-mycin` | `kt:mycin` |
 | `kt:computer-graphics` | `kt:computer-vision` |
 | `kt:computer-science` | `kt:artificial-intelligence` |
 | `kt:computing-machinery-and-intelligence` | `kt:turing-test` |
@@ -226,6 +228,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:dropout-a-simple-way-to-prevent-neural-networks-from-overfitting` | `kt:dropout` |
 | `kt:dspy` | `kt:automatic-prompt-optimization` |
 | `kt:early-stopping` | `kt:regularization` |
+| `kt:edward-shortliffe` | `kt:mycin` |
 | `kt:efficient-estimation-of-word-representations-in-vector-space` | `kt:word2vec` |
 | `kt:efficient-selectivity-and-backup-operators-in-monte-carlo-tree-search` | `kt:monte-carlo-tree-search` |
 | `kt:elastic-weight-consolidation` | `kt:catastrophic-forgetting` |
@@ -234,6 +237,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:elo-rating-system` | `kt:bradley-terry-model` |
 | `kt:embodied-ai` | `kt:alfworld` |
 | `kt:emergent-abilities-of-large-language-models` | `kt:emergent-abilities` |
+| `kt:emycin` | `kt:mycin` |
 | `kt:entity-linking` | `kt:named-entity-recognition` |
 | `kt:ethical-impact-assessment` | `kt:unesco-recommendation-on-the-ethics-of-ai` |
 | `kt:european-union` | `kt:eu-ai-act` |
@@ -297,7 +301,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:imagenet-large-scale-visual-recognition-challenge` | `kt:imagenet-and-alexnet` |
 | `kt:in-datacenter-performance-analysis-of-a-tensor-processing-unit` | `kt:tpu` |
 | `kt:inductive-bias` | `kt:alphago-zero` |
-| `kt:inference-engine` | `kt:expert-systems` |
 | `kt:information-directed-sampling` | `kt:thompson-sampling` |
 | `kt:information-extraction` | `kt:named-entity-recognition` |
 | `kt:information-processing-language` | `kt:logic-theorist` |

@@ -3377,6 +3377,103 @@
       ]
     },
     {
+      "@id": "kt:mycin",
+      "@type": "kto:Model",
+      "skos:prefLabel": "MYCIN",
+      "skos:definition": "A rule-based consultation program built at Stanford's Heuristic Programming Project in the early 1970s by Edward Shortliffe, Bruce Buchanan, Stanley Cohen and colleagues to advise physicians on antimicrobial therapy for serious infections; it combined goal-directed (backward-chaining) inference, certainty factors and an explanation facility, and became the archetypal medical expert system.",
+      "kto:domain": "ai-history",
+      "dcterms:created": "2026-12-07",
+      "kto:maturity": "historical",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The Context of the MYCIN Experiments (Chapter 1 of Rule-Based Expert Systems: The MYCIN Experiments of the Stanford Heuristic Programming Project)",
+          "dcterms:publisher": "B. G. Buchanan and E. H. Shortliffe (eds.), Addison-Wesley, 1984; author-hosted at Columbia University DBMI",
+          "schema:url": "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-01.pdf",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "A Model of Inexact Reasoning in Medicine",
+          "dcterms:publisher": "E. H. Shortliffe and B. G. Buchanan, Mathematical Biosciences 23:351–379 (1975), reprinted as Chapter 11 of the MYCIN book",
+          "schema:url": "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-11.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "An Evaluation of MYCIN's Advice",
+          "dcterms:publisher": "V. L. Yu, L. M. Fagan, S. W. Bennett, W. J. Clancey et al., JAMA 242:1279–1282 (1979), reprinted as Chapter 31 of the MYCIN book",
+          "schema:url": "https://people.dbmi.columbia.edu/shortliffe/Buchanan-Shortliffe-1984/Chapter-31.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Computer-Based Medical Consultations: MYCIN",
+          "dcterms:publisher": "E. H. Shortliffe, Elsevier, 1976 (book version of his 1975 Stanford PhD dissertation); Columbia DBMI book page",
+          "schema:url": "https://impact.dbmi.columbia.edu/shortliffe/Shortliffe-1976/MYCIN%20thesis%20Book.htm",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "The Certainty-Factor Model",
+          "dcterms:publisher": "David Heckerman, Encyclopedia of Artificial Intelligence, 2nd ed., 1992, pp. 131–138 (Microsoft Research publication page)",
+          "schema:url": "https://www.microsoft.com/en-us/research/publication/certainty-factor-model/",
+          "kto:sourceType": "lab-research"
+        }
+      ],
+      "kto:file": "articles/ai-history/mycin.md",
+      "skos:altLabel": [
+        "Mycin",
+        "MYCIN expert system",
+        "MYCIN consultation program"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:expert-systems"
+        },
+        {
+          "@id": "kt:symbolic-ai"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:knowledge-base"
+        },
+        {
+          "@id": "kt:knowledge-representation"
+        },
+        {
+          "@id": "kt:explainable-ai"
+        },
+        {
+          "@id": "kt:inference-engine"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:edward-shortliffe"
+        },
+        {
+          "@id": "kt:bruce-buchanan"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:computer-based-medical-consultations-mycin"
+        }
+      ],
+      "kto:precededBy": [
+        {
+          "@id": "kt:dendral"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:certainty-factor-model"
+        }
+      ],
+      "kto:followedBy": [
+        {
+          "@id": "kt:emycin"
+        }
+      ]
+    },
+    {
       "@id": "kt:perceptron",
       "@type": "kto:Algorithm",
       "skos:prefLabel": "Perceptron",
