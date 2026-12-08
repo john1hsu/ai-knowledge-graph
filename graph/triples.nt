@@ -4153,6 +4153,32 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/logic-theorist> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/information-processing-language> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/logic-theorist> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/the-logic-theory-machine-a-complex-information-processing-system> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/logic-theorist> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "historical" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://purl.org/dc/terms/created> "2026-12-08" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Algorithm> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2000/01/rdf-schema#label> "Logistic regression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#altLabel> "logistic classifier" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#altLabel> "logit model" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#altLabel> "logit regression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#altLabel> "multinomial logistic regression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#altLabel> "softmax regression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/generalized-linear-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/supervised-learning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#definition> "A linear probabilistic classifier that passes a weighted sum of input features through the logistic (sigmoid) function, or the softmax for several classes, to estimate class probabilities; it is fit by maximum likelihood, which is equivalent to minimising a convex cross-entropy loss." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#prefLabel> "Logistic regression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/artificial-neural-network> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/conditional-random-field> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/perceptron> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s6> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <https://github.com/john1hsu/ai-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/ai-knowledge-graph/id/support-vector-machine> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <https://github.com/john1hsu/ai-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/ai-knowledge-graph/id/naive-bayes> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "ml-foundations" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "foundational" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/logistic-regression> <https://github.com/john1hsu/ai-knowledge-graph/ontology#trainedWith> <https://github.com/john1hsu/ai-knowledge-graph/id/stochastic-gradient-descent> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/long-short-term-memory> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/long-short-term-memory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Architecture> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/long-short-term-memory> <http://www.w3.org/2000/01/rdf-schema#label> "Long short-term memory" .
@@ -10945,6 +10971,36 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/logic-theorist/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/logic-theorist/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "preprint" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/logic-theorist/s5> <https://schema.org/url> "https://arxiv.org/abs/2603.13514" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s1> <http://purl.org/dc/terms/publisher> "Stanford University (Jurafsky and Martin), draft of August 24, 2025" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s1> <http://purl.org/dc/terms/title> "Speech and Language Processing (3rd ed. draft), Chapter 4: Logistic Regression and Text Classification" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s1> <https://schema.org/url> "https://web.stanford.edu/~jurafsky/slp3/old_aug25/4.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s2> <http://purl.org/dc/terms/publisher> "NIPS 14, 2001 (Ng and Jordan)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s2> <http://purl.org/dc/terms/title> "On Discriminative vs. Generative Classifiers: A comparison of logistic regression and naive Bayes" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s2> <https://schema.org/url> "https://papers.nips.cc/paper/2001/hash/7b7a53e239400a13bd6be6c91c4f6c4e-Abstract.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s3> <http://purl.org/dc/terms/publisher> "MIT OpenCourseWare, Spring 2012 (Cynthia Rudin)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s3> <http://purl.org/dc/terms/title> "Logistic Regression (15.097 Prediction: Machine Learning and Statistics, lecture notes)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s3> <https://schema.org/url> "https://www.ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/6cf16fe0e60b5eaafb91b5a00f62559c_MIT15_097S12_lec09.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s4> <http://purl.org/dc/terms/publisher> "Stanford CS109 (Lisa Yan and Jerry Cain), November 2020" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s4> <http://purl.org/dc/terms/title> "Lecture Notes #26: Logistic Regression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s4> <https://schema.org/url> "https://web.stanford.edu/class/archive/cs/cs109/cs109.1212/lectureNotes/LN26_logistic_regression.pdf" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s5> <http://purl.org/dc/terms/publisher> "Studies in History and Philosophy of Biological and Biomedical Sciences 35(4), 613–626 (2004), PhilPapers record" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s5> <http://purl.org/dc/terms/title> "The early origins of the logit model" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s5> <https://schema.org/url> "https://philpapers.org/rec/JCRTEO" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s6> <http://purl.org/dc/terms/publisher> "scikit-learn 1.9.1 documentation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s6> <http://purl.org/dc/terms/title> "sklearn.linear_model.LogisticRegression" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/logistic-regression/s6> <https://schema.org/url> "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/long-short-term-memory/s1> <http://purl.org/dc/terms/publisher> "Neural Computation 9(8):1735–1780 (1997) (Hochreiter and Schmidhuber), via ML Anthology" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/long-short-term-memory/s1> <http://purl.org/dc/terms/title> "Long Short-Term Memory" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/long-short-term-memory/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .

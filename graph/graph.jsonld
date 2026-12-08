@@ -15879,6 +15879,95 @@
       ]
     },
     {
+      "@id": "kt:logistic-regression",
+      "@type": "kto:Algorithm",
+      "skos:prefLabel": "Logistic regression",
+      "skos:definition": "A linear probabilistic classifier that passes a weighted sum of input features through the logistic (sigmoid) function, or the softmax for several classes, to estimate class probabilities; it is fit by maximum likelihood, which is equivalent to minimising a convex cross-entropy loss.",
+      "kto:domain": "ml-foundations",
+      "dcterms:created": "2026-12-08",
+      "kto:maturity": "foundational",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Speech and Language Processing (3rd ed. draft), Chapter 4: Logistic Regression and Text Classification",
+          "dcterms:publisher": "Stanford University (Jurafsky and Martin), draft of August 24, 2025",
+          "schema:url": "https://web.stanford.edu/~jurafsky/slp3/old_aug25/4.pdf",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "On Discriminative vs. Generative Classifiers: A comparison of logistic regression and naive Bayes",
+          "dcterms:publisher": "NIPS 14, 2001 (Ng and Jordan)",
+          "schema:url": "https://papers.nips.cc/paper/2001/hash/7b7a53e239400a13bd6be6c91c4f6c4e-Abstract.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Logistic Regression (15.097 Prediction: Machine Learning and Statistics, lecture notes)",
+          "dcterms:publisher": "MIT OpenCourseWare, Spring 2012 (Cynthia Rudin)",
+          "schema:url": "https://www.ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/6cf16fe0e60b5eaafb91b5a00f62559c_MIT15_097S12_lec09.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Lecture Notes #26: Logistic Regression",
+          "dcterms:publisher": "Stanford CS109 (Lisa Yan and Jerry Cain), November 2020",
+          "schema:url": "https://web.stanford.edu/class/archive/cs/cs109/cs109.1212/lectureNotes/LN26_logistic_regression.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "The early origins of the logit model",
+          "dcterms:publisher": "Studies in History and Philosophy of Biological and Biomedical Sciences 35(4), 613–626 (2004), PhilPapers record",
+          "schema:url": "https://philpapers.org/rec/JCRTEO",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "sklearn.linear_model.LogisticRegression",
+          "dcterms:publisher": "scikit-learn 1.9.1 documentation",
+          "schema:url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/ml-foundations/logistic-regression.md",
+      "skos:altLabel": [
+        "logit model",
+        "logit regression",
+        "logistic classifier",
+        "multinomial logistic regression",
+        "softmax regression"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:supervised-learning"
+        },
+        {
+          "@id": "kt:generalized-linear-model"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:perceptron"
+        },
+        {
+          "@id": "kt:artificial-neural-network"
+        },
+        {
+          "@id": "kt:conditional-random-field"
+        }
+      ],
+      "kto:trainedWith": [
+        {
+          "@id": "kt:stochastic-gradient-descent"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:naive-bayes"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:support-vector-machine"
+        }
+      ]
+    },
+    {
       "@id": "kt:loss-function",
       "@type": "kto:Concept",
       "skos:prefLabel": "Loss function",

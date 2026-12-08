@@ -6,14 +6,13 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 |---|---|
 | `kt:microsoft-research` | `kt:alfworld`, `kt:autogen`, `kt:zero-redundancy-optimizer`, `kt:residual-connection`, `kt:graphrag` |
 | `kt:model-parallelism` | `kt:data-parallelism`, `kt:parallel-computing`, `kt:pipeline-parallelism`, `kt:tensor-parallelism`, `kt:zero-redundancy-optimizer` |
+| `kt:support-vector-machine` | `kt:perceptron`, `kt:empirical-risk-minimization`, `kt:logistic-regression`, `kt:loss-function`, `kt:statistical-learning-theory` |
 | `kt:agentic-systems` | `kt:agentic-workflow`, `kt:autogen`, `kt:langgraph`, `kt:multi-agent-systems` |
 | `kt:anthropic` | `kt:model-context-protocol`, `kt:openai`, `kt:responsible-scaling-policy`, `kt:constitutional-ai` |
 | `kt:automated-planning` | `kt:planning-in-llms`, `kt:general-problem-solver`, `kt:heuristic-search`, `kt:knowledge-representation` |
-| `kt:logistic-regression` | `kt:conditional-random-field`, `kt:empirical-risk-minimization`, `kt:loss-function`, `kt:bradley-terry-model` |
 | `kt:markov-chain` | `kt:hidden-markov-model`, `kt:markov-decision-process`, `kt:markov-decision-process`, `kt:language-model` |
 | `kt:meta-ai` | `kt:toolformer`, `kt:pytorch`, `kt:mask-r-cnn`, `kt:faiss` |
 | `kt:r-cnn` | `kt:faster-r-cnn`, `kt:mask-r-cnn`, `kt:pascal-voc`, `kt:yolo` |
-| `kt:support-vector-machine` | `kt:perceptron`, `kt:empirical-risk-minimization`, `kt:loss-function`, `kt:statistical-learning-theory` |
 | `kt:all-reduce` | `kt:data-parallelism`, `kt:distributed-training`, `kt:tensor-parallelism` |
 | `kt:application-specific-integrated-circuit` | `kt:deep-blue`, `kt:ai-accelerator`, `kt:tpu` |
 | `kt:autonomous-driving` | `kt:object-detection`, `kt:semantic-segmentation`, `kt:yolo` |
@@ -271,6 +270,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:gelu` | `kt:activation-function` |
 | `kt:gemini` | `kt:google-deepmind` |
 | `kt:general-purpose-ai-model` | `kt:eu-ai-act` |
+| `kt:generalized-linear-model` | `kt:logistic-regression` |
 | `kt:generative-adversarial-nets` | `kt:generative-adversarial-network` |
 | `kt:george-cybenko` | `kt:universal-approximation-theorem` |
 | `kt:george-polya` | `kt:allen-newell` |
@@ -404,6 +404,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:multi-task-learning` | `kt:transfer-learning` |
 | `kt:multimodal-learning` | `kt:vision-language-model` |
 | `kt:murray-campbell` | `kt:deep-blue` |
+| `kt:naive-bayes` | `kt:logistic-regression` |
 | `kt:natural-policy-gradient` | `kt:trust-region-policy-optimization` |
 | `kt:negative-transfer` | `kt:transfer-learning` |
 | `kt:neocognitron` | `kt:convolutional-neural-network` |

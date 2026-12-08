@@ -3487,6 +3487,30 @@
     ]
   },
   {
+    "id": "kt:logistic-regression",
+    "title": "Logistic regression",
+    "aliases": [
+      "logit model",
+      "logit regression",
+      "logistic classifier",
+      "multinomial logistic regression",
+      "softmax regression"
+    ],
+    "type": "Algorithm",
+    "domain": "ml-foundations",
+    "file": "articles/ml-foundations/logistic-regression.md",
+    "created": "2026-12-08",
+    "maturity": "foundational",
+    "source_urls": [
+      "https://web.stanford.edu/~jurafsky/slp3/old_aug25/4.pdf",
+      "https://papers.nips.cc/paper/2001/hash/7b7a53e239400a13bd6be6c91c4f6c4e-Abstract.html",
+      "https://www.ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/6cf16fe0e60b5eaafb91b5a00f62559c_MIT15_097S12_lec09.pdf",
+      "https://web.stanford.edu/class/archive/cs/cs109/cs109.1212/lectureNotes/LN26_logistic_regression.pdf",
+      "https://philpapers.org/rec/JCRTEO",
+      "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html"
+    ]
+  },
+  {
     "id": "kt:long-short-term-memory",
     "title": "Long short-term memory",
     "aliases": [
