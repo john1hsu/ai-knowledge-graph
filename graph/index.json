@@ -5891,6 +5891,28 @@
     ]
   },
   {
+    "id": "kt:text-to-image-generation",
+    "title": "Text-to-image generation",
+    "aliases": [
+      "text-to-image synthesis",
+      "text-conditioned image generation",
+      "T2I"
+    ],
+    "type": "Application",
+    "domain": "computer-vision-and-multimodal",
+    "file": "articles/computer-vision-and-multimodal/text-to-image-generation.md",
+    "created": "2026-12-09",
+    "maturity": "established",
+    "source_urls": [
+      "https://proceedings.mlr.press/v48/reed16.html",
+      "https://proceedings.mlr.press/v139/ramesh21a.html",
+      "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ec795aeadae0b7d230fa35cbaf04c041-Abstract.html",
+      "https://arxiv.org/abs/2207.12598",
+      "https://huggingface.co/docs/diffusers/using-diffusers/conditional_image_generation",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf"
+    ]
+  },
+  {
     "id": "kt:tf-idf",
     "title": "TF-IDF",
     "aliases": [

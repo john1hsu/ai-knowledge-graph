@@ -17,6 +17,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:application-specific-integrated-circuit` | `kt:deep-blue`, `kt:ai-accelerator`, `kt:tpu` |
 | `kt:autonomous-driving` | `kt:object-detection`, `kt:semantic-segmentation`, `kt:yolo` |
 | `kt:herbert-a-simon` | `kt:allen-newell`, `kt:general-problem-solver`, `kt:logic-theorist` |
+| `kt:hugging-face-diffusers` | `kt:diffusion-model`, `kt:latent-diffusion-model`, `kt:text-to-image-generation` |
 | `kt:hugging-face-peft` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
 | `kt:knowledge-base` | `kt:dendral`, `kt:expert-systems`, `kt:mycin` |
 | `kt:lora` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
@@ -51,7 +52,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:generalized-advantage-estimation` | `kt:proximal-policy-optimization`, `kt:trust-region-policy-optimization` |
 | `kt:highway-network` | `kt:residual-connection`, `kt:residual-connection` |
 | `kt:hugging-face` | `kt:hugging-face-transformers`, `kt:hugging-face-trl` |
-| `kt:hugging-face-diffusers` | `kt:diffusion-model`, `kt:latent-diffusion-model` |
 | `kt:hugging-face-hub` | `kt:datasheets-for-datasets`, `kt:model-cards` |
 | `kt:induction-head` | `kt:mechanistic-interpretability`, `kt:in-context-learning` |
 | `kt:inference-engine` | `kt:expert-systems`, `kt:mycin` |
@@ -90,7 +90,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:soft-actor-critic` | `kt:actor-critic`, `kt:double-q-learning` |
 | `kt:sparse-autoencoder` | `kt:autoencoder`, `kt:mechanistic-interpretability` |
 | `kt:tensorflow-serving` | `kt:model-serving`, `kt:triton-inference-server` |
-| `kt:text-to-image-generation` | `kt:diffusion-model`, `kt:latent-diffusion-model` |
 | `kt:the-curious-case-of-neural-text-degeneration` | `kt:beam-search`, `kt:sampling-temperature-and-top-p` |
 | `kt:tokenization` | `kt:perplexity`, `kt:structured-output` |
 | `kt:transposed-convolution` | `kt:semantic-segmentation`, `kt:u-net` |
@@ -167,6 +166,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:christian-szegedy` | `kt:adversarial-example` |
 | `kt:christopher-watkins` | `kt:q-learning` |
 | `kt:cider` | `kt:image-captioning` |
+| `kt:classifier-free-guidance` | `kt:text-to-image-generation` |
 | `kt:claude` | `kt:constitutional-ai` |
 | `kt:clipper-prediction-serving-system` | `kt:model-serving` |
 | `kt:cognitive-science` | `kt:connectionism` |
@@ -206,6 +206,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:deep-residual-learning-for-image-recognition` | `kt:residual-connection` |
 | `kt:deep-thought-chess-computer` | `kt:deep-blue` |
 | `kt:deep-unsupervised-learning-using-nonequilibrium-thermodynamics` | `kt:diffusion-model` |
+| `kt:deepfake` | `kt:text-to-image-generation` |
 | `kt:deepspeed` | `kt:zero-redundancy-optimizer` |
 | `kt:deformable-part-model` | `kt:pascal-voc` |
 | `kt:delving-deep-into-rectifiers` | `kt:weight-initialization` |

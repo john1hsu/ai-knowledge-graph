@@ -7099,6 +7099,114 @@
       ]
     },
     {
+      "@id": "kt:text-to-image-generation",
+      "@type": "kto:Application",
+      "skos:prefLabel": "Text-to-image generation",
+      "skos:definition": "The task of synthesizing a new image from a natural-language description (a prompt) with a conditional generative model; the field moved from text-conditioned GANs (2016) through autoregressive transformers over image tokens (DALL-E, 2021) to text-conditioned diffusion models, which dominate practice today.",
+      "kto:domain": "computer-vision-and-multimodal",
+      "dcterms:created": "2026-12-09",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Generative Adversarial Text to Image Synthesis",
+          "dcterms:publisher": "Reed, Akata, Yan, Logeswaran, Schiele and Lee, ICML 2016, PMLR 48:1060–1069",
+          "schema:url": "https://proceedings.mlr.press/v48/reed16.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Zero-Shot Text-to-Image Generation",
+          "dcterms:publisher": "Ramesh, Pavlov, Goh, Gray, Voss, Radford, Chen and Sutskever, ICML 2021, PMLR 139:8821–8831",
+          "schema:url": "https://proceedings.mlr.press/v139/ramesh21a.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+          "dcterms:publisher": "Saharia et al., Advances in Neural Information Processing Systems 35 (NeurIPS 2022)",
+          "schema:url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ec795aeadae0b7d230fa35cbaf04c041-Abstract.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Classifier-Free Diffusion Guidance (arXiv:2207.12598)",
+          "dcterms:publisher": "Ho and Salimans, authors' arXiv version (July 2022); short version at a NeurIPS 2021 workshop",
+          "schema:url": "https://arxiv.org/abs/2207.12598",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Text-to-image",
+          "dcterms:publisher": "Hugging Face Diffusers documentation",
+          "schema:url": "https://huggingface.co/docs/diffusers/using-diffusers/conditional_image_generation",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (NIST AI 100-4)",
+          "dcterms:publisher": "National Institute of Standards and Technology, November 2024",
+          "schema:url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/computer-vision-and-multimodal/text-to-image-generation.md",
+      "skos:altLabel": [
+        "text-to-image synthesis",
+        "text-conditioned image generation",
+        "T2I"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:generative-model"
+        },
+        {
+          "@id": "kt:computer-vision"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:diffusion-model"
+        },
+        {
+          "@id": "kt:latent-diffusion-model"
+        },
+        {
+          "@id": "kt:generative-adversarial-network"
+        },
+        {
+          "@id": "kt:clip"
+        },
+        {
+          "@id": "kt:vision-language-model"
+        }
+      ],
+      "kto:basedOn": [
+        {
+          "@id": "kt:diffusion-model"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:classifier-free-guidance"
+        }
+      ],
+      "kto:evaluatedOn": [
+        {
+          "@id": "kt:ms-coco"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:image-captioning"
+        }
+      ],
+      "kto:causes": [
+        {
+          "@id": "kt:deepfake"
+        }
+      ],
+      "kto:implementedIn": [
+        {
+          "@id": "kt:hugging-face-diffusers"
+        }
+      ]
+    },
+    {
       "@id": "kt:u-net",
       "@type": "kto:Architecture",
       "skos:prefLabel": "U-Net",

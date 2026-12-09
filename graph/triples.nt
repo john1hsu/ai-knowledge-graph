@@ -13936,6 +13936,36 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/test-time-compute/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/test-time-compute/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "preprint" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/test-time-compute/s6> <https://schema.org/url> "https://arxiv.org/abs/2412.21187" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s1> <http://purl.org/dc/terms/publisher> "Reed, Akata, Yan, Logeswaran, Schiele and Lee, ICML 2016, PMLR 48:1060–1069" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s1> <http://purl.org/dc/terms/title> "Generative Adversarial Text to Image Synthesis" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s1> <https://schema.org/url> "https://proceedings.mlr.press/v48/reed16.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s2> <http://purl.org/dc/terms/publisher> "Ramesh, Pavlov, Goh, Gray, Voss, Radford, Chen and Sutskever, ICML 2021, PMLR 139:8821–8831" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s2> <http://purl.org/dc/terms/title> "Zero-Shot Text-to-Image Generation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s2> <https://schema.org/url> "https://proceedings.mlr.press/v139/ramesh21a.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s3> <http://purl.org/dc/terms/publisher> "Saharia et al., Advances in Neural Information Processing Systems 35 (NeurIPS 2022)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s3> <http://purl.org/dc/terms/title> "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s3> <https://schema.org/url> "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ec795aeadae0b7d230fa35cbaf04c041-Abstract.html" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s4> <http://purl.org/dc/terms/publisher> "Ho and Salimans, authors' arXiv version (July 2022); short version at a NeurIPS 2021 workshop" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s4> <http://purl.org/dc/terms/title> "Classifier-Free Diffusion Guidance (arXiv:2207.12598)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s4> <https://schema.org/url> "https://arxiv.org/abs/2207.12598" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s5> <http://purl.org/dc/terms/publisher> "Hugging Face Diffusers documentation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s5> <http://purl.org/dc/terms/title> "Text-to-image" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s5> <https://schema.org/url> "https://huggingface.co/docs/diffusers/using-diffusers/conditional_image_generation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s6> <http://purl.org/dc/terms/publisher> "National Institute of Standards and Technology, November 2024" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s6> <http://purl.org/dc/terms/title> "Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (NIST AI 100-4)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s6> <https://schema.org/url> "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/tf-idf/s1> <http://purl.org/dc/terms/publisher> "Karen Spärck Jones, Journal of Documentation 28(1), 11-21 (1972); 2004 reprint hosted by City, University of London" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/tf-idf/s1> <http://purl.org/dc/terms/title> "A statistical interpretation of term specificity and its application in retrieval" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/tf-idf/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
@@ -15222,6 +15252,35 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/test-time-compute> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "prompting-and-reasoning" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/test-time-compute> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "emerging" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/test-time-compute> <https://github.com/john1hsu/ai-knowledge-graph/ontology#usedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/reasoning-models> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://purl.org/dc/terms/created> "2026-12-09" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Application> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2000/01/rdf-schema#label> "Text-to-image generation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#altLabel> "T2I" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#altLabel> "text-conditioned image generation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#altLabel> "text-to-image synthesis" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/computer-vision> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/generative-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#definition> "The task of synthesizing a new image from a natural-language description (a prompt) with a conditional generative model; the field moved from text-conditioned GANs (2016) through autoregressive transformers over image tokens (DALL-E, 2021) to text-conditioned diffusion models, which dominate practice today." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Text-to-image generation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/clip> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/diffusion-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/generative-adversarial-network> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/latent-diffusion-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/vision-language-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/text-to-image-generation/s6> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#basedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/diffusion-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#causes> <https://github.com/john1hsu/ai-knowledge-graph/id/deepfake> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/ai-knowledge-graph/id/image-captioning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/ai-knowledge-graph/id/classifier-free-guidance> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "computer-vision-and-multimodal" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#evaluatedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/ms-coco> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-diffusers> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/text-to-image-generation> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/tf-idf> <http://purl.org/dc/terms/created> "2026-11-09" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/tf-idf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Technique> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/tf-idf> <http://www.w3.org/2000/01/rdf-schema#label> "TF-IDF" .
