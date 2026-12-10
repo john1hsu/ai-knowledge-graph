@@ -24920,6 +24920,104 @@
       ]
     },
     {
+      "@id": "kt:hugging-face-peft",
+      "@type": "kto:Tool",
+      "skos:prefLabel": "Hugging Face PEFT",
+      "skos:definition": "An open-source Python library from Hugging Face that implements parameter-efficient fine-tuning methods such as LoRA and its variants, prompt and prefix tuning, and IA3, so a large pretrained model can be adapted by training and saving only a small set of added parameters.",
+      "kto:domain": "training-and-adaptation",
+      "dcterms:created": "2026-12-10",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "PEFT documentation: PEFT",
+          "dcterms:publisher": "Hugging Face",
+          "schema:url": "https://huggingface.co/docs/peft/index",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PEFT documentation: Quicktour (main)",
+          "dcterms:publisher": "Hugging Face",
+          "schema:url": "https://huggingface.co/docs/peft/main/en/quicktour",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PEFT documentation: Parameter efficient fine-tuning methods (main)",
+          "dcterms:publisher": "Hugging Face",
+          "schema:url": "https://huggingface.co/docs/peft/main/en/methods/overview",
+          "kto:sourceType": "official-docs"
+        },
+        {
+          "dcterms:title": "PEFT: Parameter-Efficient Fine-Tuning of Billion-Scale Models on Low-Resource Hardware",
+          "dcterms:publisher": "Hugging Face blog, 10 February 2023 (Mangrulkar and Paul)",
+          "schema:url": "https://huggingface.co/blog/peft",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "huggingface/peft: State-of-the-art Parameter-Efficient Fine-Tuning",
+          "dcterms:publisher": "GitHub (Hugging Face)",
+          "schema:url": "https://github.com/huggingface/peft",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "dcterms:publisher": "arXiv:2106.09685 (Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang and Chen), 2021",
+          "schema:url": "https://arxiv.org/abs/2106.09685",
+          "kto:sourceType": "primary"
+        }
+      ],
+      "kto:file": "articles/training-and-adaptation/hugging-face-peft.md",
+      "skos:altLabel": [
+        "PEFT library",
+        "huggingface/peft"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:parameter-efficient-fine-tuning"
+        },
+        {
+          "@id": "kt:fine-tuning"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:lora"
+        },
+        {
+          "@id": "kt:qlora"
+        },
+        {
+          "@id": "kt:prompt-tuning"
+        },
+        {
+          "@id": "kt:hugging-face-trl"
+        },
+        {
+          "@id": "kt:catastrophic-forgetting"
+        },
+        {
+          "@id": "kt:diffusion-model"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:hugging-face"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:hugging-face-transformers"
+        },
+        {
+          "@id": "kt:pytorch"
+        }
+      ],
+      "kto:basedOn": [
+        {
+          "@id": "kt:lora"
+        }
+      ]
+    },
+    {
       "@id": "kt:hugging-face-trl",
       "@type": "kto:Tool",
       "skos:prefLabel": "Hugging Face TRL",

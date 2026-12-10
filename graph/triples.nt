@@ -3383,6 +3383,33 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/hotpotqa> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/hotpotqa-a-dataset-for-diverse-explainable-multi-hop-question-answering> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/hotpotqa> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/hotpotqa> <https://github.com/john1hsu/ai-knowledge-graph/ontology#studiedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/natural-language-processing> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Tool> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2000/01/rdf-schema#label> "Hugging Face PEFT" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#altLabel> "PEFT library" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#altLabel> "huggingface/peft" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/fine-tuning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/parameter-efficient-fine-tuning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#definition> "An open-source Python library from Hugging Face that implements parameter-efficient fine-tuning methods such as LoRA and its variants, prompt and prefix tuning, and IA3, so a large pretrained model can be adapted by training and saving only a small set of added parameters." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hugging Face PEFT" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/catastrophic-forgetting> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/diffusion-model> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-trl> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/lora> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/prompt-tuning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/qlora> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s5> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s6> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <https://github.com/john1hsu/ai-knowledge-graph/ontology#basedOn> <https://github.com/john1hsu/ai-knowledge-graph/id/lora> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <https://github.com/john1hsu/ai-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-transformers> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <https://github.com/john1hsu/ai-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/ai-knowledge-graph/id/pytorch> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "training-and-adaptation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-peft> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-transformers> <http://purl.org/dc/terms/created> "2026-11-08" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-transformers> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Tool> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/hugging-face-transformers> <http://www.w3.org/2000/01/rdf-schema#label> "Hugging Face Transformers" .
@@ -10156,6 +10183,36 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/hotpotqa/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/hotpotqa/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/hotpotqa/s5> <https://schema.org/url> "https://huggingface.co/datasets/hotpot_qa?row=16" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s1> <http://purl.org/dc/terms/publisher> "Hugging Face" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s1> <http://purl.org/dc/terms/title> "PEFT documentation: PEFT" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s1> <https://schema.org/url> "https://huggingface.co/docs/peft/index" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s2> <http://purl.org/dc/terms/publisher> "Hugging Face" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s2> <http://purl.org/dc/terms/title> "PEFT documentation: Quicktour (main)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s2> <https://schema.org/url> "https://huggingface.co/docs/peft/main/en/quicktour" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s3> <http://purl.org/dc/terms/publisher> "Hugging Face" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s3> <http://purl.org/dc/terms/title> "PEFT documentation: Parameter efficient fine-tuning methods (main)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s3> <https://schema.org/url> "https://huggingface.co/docs/peft/main/en/methods/overview" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s4> <http://purl.org/dc/terms/publisher> "Hugging Face blog, 10 February 2023 (Mangrulkar and Paul)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s4> <http://purl.org/dc/terms/title> "PEFT: Parameter-Efficient Fine-Tuning of Billion-Scale Models on Low-Resource Hardware" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s4> <https://schema.org/url> "https://huggingface.co/blog/peft" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s5> <http://purl.org/dc/terms/publisher> "GitHub (Hugging Face)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s5> <http://purl.org/dc/terms/title> "huggingface/peft: State-of-the-art Parameter-Efficient Fine-Tuning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s5> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s5> <https://schema.org/url> "https://github.com/huggingface/peft" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s6> <http://purl.org/dc/terms/publisher> "arXiv:2106.09685 (Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang and Chen), 2021" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s6> <http://purl.org/dc/terms/title> "LoRA: Low-Rank Adaptation of Large Language Models" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-peft/s6> <https://schema.org/url> "https://arxiv.org/abs/2106.09685" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-transformers/s1> <http://purl.org/dc/terms/publisher> "Proceedings of EMNLP 2020, System Demonstrations, pp. 38–45 (Wolf et al., Hugging Face)" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-transformers/s1> <http://purl.org/dc/terms/title> "Transformers: State-of-the-Art Natural Language Processing" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/hugging-face-transformers/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .

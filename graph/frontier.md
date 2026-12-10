@@ -4,6 +4,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
+| `kt:lora` | `kt:hugging-face-peft`, `kt:hugging-face-peft`, `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
 | `kt:microsoft-research` | `kt:alfworld`, `kt:autogen`, `kt:zero-redundancy-optimizer`, `kt:residual-connection`, `kt:graphrag` |
 | `kt:model-parallelism` | `kt:data-parallelism`, `kt:parallel-computing`, `kt:pipeline-parallelism`, `kt:tensor-parallelism`, `kt:zero-redundancy-optimizer` |
 | `kt:support-vector-machine` | `kt:perceptron`, `kt:empirical-risk-minimization`, `kt:logistic-regression`, `kt:loss-function`, `kt:statistical-learning-theory` |
@@ -17,10 +18,9 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:application-specific-integrated-circuit` | `kt:deep-blue`, `kt:ai-accelerator`, `kt:tpu` |
 | `kt:autonomous-driving` | `kt:object-detection`, `kt:semantic-segmentation`, `kt:yolo` |
 | `kt:herbert-a-simon` | `kt:allen-newell`, `kt:general-problem-solver`, `kt:logic-theorist` |
+| `kt:hugging-face` | `kt:hugging-face-transformers`, `kt:hugging-face-peft`, `kt:hugging-face-trl` |
 | `kt:hugging-face-diffusers` | `kt:diffusion-model`, `kt:latent-diffusion-model`, `kt:text-to-image-generation` |
-| `kt:hugging-face-peft` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
 | `kt:knowledge-base` | `kt:dendral`, `kt:expert-systems`, `kt:mycin` |
-| `kt:lora` | `kt:parameter-efficient-fine-tuning`, `kt:prompt-tuning`, `kt:qlora` |
 | `kt:physical-symbol-system-hypothesis` | `kt:allen-newell`, `kt:heuristic-search`, `kt:symbolic-ai` |
 | `kt:post-training-quantization` | `kt:awq`, `kt:gptq`, `kt:smoothquant` |
 | `kt:uc-berkeley` | `kt:memgpt`, `kt:vllm`, `kt:trust-region-policy-optimization` |
@@ -51,7 +51,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:finite-automaton` | `kt:a-logical-calculus-of-the-ideas-immanent-in-nervous-activity`, `kt:hidden-markov-model` |
 | `kt:generalized-advantage-estimation` | `kt:proximal-policy-optimization`, `kt:trust-region-policy-optimization` |
 | `kt:highway-network` | `kt:residual-connection`, `kt:residual-connection` |
-| `kt:hugging-face` | `kt:hugging-face-transformers`, `kt:hugging-face-trl` |
 | `kt:hugging-face-hub` | `kt:datasheets-for-datasets`, `kt:model-cards` |
 | `kt:induction-head` | `kt:mechanistic-interpretability`, `kt:in-context-learning` |
 | `kt:inference-engine` | `kt:expert-systems`, `kt:mycin` |

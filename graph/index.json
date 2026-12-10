@@ -2838,6 +2838,27 @@
     ]
   },
   {
+    "id": "kt:hugging-face-peft",
+    "title": "Hugging Face PEFT",
+    "aliases": [
+      "PEFT library",
+      "huggingface/peft"
+    ],
+    "type": "Tool",
+    "domain": "training-and-adaptation",
+    "file": "articles/training-and-adaptation/hugging-face-peft.md",
+    "created": "2026-12-10",
+    "maturity": "established",
+    "source_urls": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/peft/main/en/quicktour",
+      "https://huggingface.co/docs/peft/main/en/methods/overview",
+      "https://huggingface.co/blog/peft",
+      "https://github.com/huggingface/peft",
+      "https://arxiv.org/abs/2106.09685"
+    ]
+  },
+  {
     "id": "kt:hugging-face-transformers",
     "title": "Hugging Face Transformers",
     "aliases": [
