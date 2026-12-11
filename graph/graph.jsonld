@@ -8616,6 +8616,94 @@
       ]
     },
     {
+      "@id": "kt:gated-recurrent-unit",
+      "@type": "kto:Architecture",
+      "skos:prefLabel": "Gated recurrent unit",
+      "skos:definition": "A recurrent neural network unit, introduced by Cho et al. in 2014, that uses a reset gate and an update gate to decide how much of its previous hidden state to forget or carry forward; a simpler two-gate alternative to the LSTM with no separate memory cell.",
+      "kto:domain": "deep-learning",
+      "dcterms:created": "2026-12-11",
+      "kto:maturity": "established",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+          "dcterms:publisher": "EMNLP 2014, pp. 1724–1734 (Cho, van Merriënboer, Gulcehre, Bahdanau, Bougares, Schwenk, Bengio), ACL Anthology",
+          "schema:url": "https://aclanthology.org/D14-1179",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation (arXiv:1406.1078, HTML)",
+          "dcterms:publisher": "Cho et al., authors' arXiv version rendered by ar5iv",
+          "schema:url": "https://ar5iv.labs.arxiv.org/html/1406.1078",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+          "dcterms:publisher": "arXiv:1412.3555 (Chung, Gulcehre, Cho, Bengio), December 2014",
+          "schema:url": "https://arxiv.org/abs/1412.3555",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "torch.nn.GRU",
+          "dcterms:publisher": "PyTorch documentation",
+          "schema:url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.GRU.md",
+          "kto:sourceType": "official-docs"
+        }
+      ],
+      "kto:file": "articles/deep-learning/gated-recurrent-unit.md",
+      "skos:altLabel": [
+        "GRU",
+        "gated recurrent network",
+        "GRU cell"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:recurrent-neural-network"
+        },
+        {
+          "@id": "kt:deep-learning"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:sequence-to-sequence-learning"
+        },
+        {
+          "@id": "kt:machine-translation"
+        },
+        {
+          "@id": "kt:automatic-speech-recognition"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:learning-phrase-representations-using-rnn-encoder-decoder"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:kyunghyun-cho"
+        },
+        {
+          "@id": "kt:yoshua-bengio"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:long-short-term-memory"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:vanishing-gradient-problem"
+        }
+      ],
+      "kto:implementedIn": [
+        {
+          "@id": "kt:pytorch"
+        }
+      ]
+    },
+    {
       "@id": "kt:layer-normalization",
       "@type": "kto:Technique",
       "skos:prefLabel": "Layer normalization",

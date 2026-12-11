@@ -24,6 +24,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:physical-symbol-system-hypothesis` | `kt:allen-newell`, `kt:heuristic-search`, `kt:symbolic-ai` |
 | `kt:post-training-quantization` | `kt:awq`, `kt:gptq`, `kt:smoothquant` |
 | `kt:uc-berkeley` | `kt:memgpt`, `kt:vllm`, `kt:trust-region-policy-optimization` |
+| `kt:yoshua-bengio` | `kt:gated-recurrent-unit`, `kt:a-neural-probabilistic-language-model`, `kt:neural-machine-translation-by-jointly-learning-to-align-and-translate` |
 | `kt:allen-institute-for-ai` | `kt:commonsenseqa`, `kt:decomposed-prompting` |
 | `kt:alpha-beta-pruning` | `kt:deep-blue`, `kt:monte-carlo-tree-search` |
 | `kt:alphabet-inc` | `kt:google-deepmind`, `kt:google` |
@@ -96,7 +97,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:vector-space-model` | `kt:information-retrieval`, `kt:tf-idf` |
 | `kt:vladimir-vapnik` | `kt:empirical-risk-minimization`, `kt:statistical-learning-theory` |
 | `kt:weight-decay` | `kt:dropout`, `kt:regularization` |
-| `kt:yoshua-bengio` | `kt:a-neural-probabilistic-language-model`, `kt:neural-machine-translation-by-jointly-learning-to-align-and-translate` |
 | `kt:a-formal-basis-for-the-heuristic-determination-of-minimum-cost-paths` | `kt:heuristic-search` |
 | `kt:a-simple-automatic-derivative-evaluation-program` | `kt:automatic-differentiation` |
 | `kt:a-star-search` | `kt:heuristic-search` |
@@ -265,7 +265,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:fully-convolutional-network` | `kt:u-net` |
 | `kt:function-approximation` | `kt:sarsa` |
 | `kt:function-calling` | `kt:structured-output` |
-| `kt:gated-recurrent-unit` | `kt:recurrent-neural-network` |
 | `kt:gddr-memory` | `kt:high-bandwidth-memory` |
 | `kt:gelu` | `kt:activation-function` |
 | `kt:gemini` | `kt:google-deepmind` |
@@ -335,12 +334,14 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:karl-pearson` | `kt:principal-component-analysis` |
 | `kt:kernel-pca` | `kt:principal-component-analysis` |
 | `kt:knowledge-graph-embedding` | `kt:knowledge-graph` |
+| `kt:kyunghyun-cho` | `kt:gated-recurrent-unit` |
 | `kt:langchain` | `kt:langgraph` |
 | `kt:language-server-protocol` | `kt:model-context-protocol` |
 | `kt:large-language-monkeys` | `kt:self-consistency` |
 | `kt:lasso` | `kt:regularization` |
 | `kt:lazygraphrag` | `kt:graphrag` |
 | `kt:learning-long-term-dependencies-with-gradient-descent-is-difficult` | `kt:vanishing-gradient-problem` |
+| `kt:learning-phrase-representations-using-rnn-encoder-decoder` | `kt:gated-recurrent-unit` |
 | `kt:learning-representations-by-back-propagating-errors` | `kt:backpropagation` |
 | `kt:learning-to-predict-by-the-methods-of-temporal-differences` | `kt:temporal-difference-learning` |
 | `kt:learning-to-rank` | `kt:reranking` |

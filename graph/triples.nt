@@ -2861,6 +2861,31 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/foundation-model> <https://github.com/john1hsu/ai-knowledge-graph/ontology#regulatedBy> <https://github.com/john1hsu/ai-knowledge-graph/id/eu-ai-act> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/foundation-model> <https://github.com/john1hsu/ai-knowledge-graph/ontology#trainedWith> <https://github.com/john1hsu/ai-knowledge-graph/id/pretraining> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/foundation-model> <https://github.com/john1hsu/ai-knowledge-graph/ontology#trainedWith> <https://github.com/john1hsu/ai-knowledge-graph/id/self-supervised-learning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Architecture> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2000/01/rdf-schema#label> "Gated recurrent unit" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#altLabel> "GRU cell" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#altLabel> "GRU" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#altLabel> "gated recurrent network" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/deep-learning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/ai-knowledge-graph/id/recurrent-neural-network> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#definition> "A recurrent neural network unit, introduced by Cho et al. in 2014, that uses a reset gate and an update gate to decide how much of its previous hidden state to forget or carry forward; a simpler two-gate alternative to the LSTM with no separate memory cell." .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#prefLabel> "Gated recurrent unit" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/automatic-speech-recognition> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/machine-translation> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/ai-knowledge-graph/id/sequence-to-sequence-learning> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s1> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s2> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s3> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s4> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/ai-knowledge-graph/id/long-short-term-memory> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/kyunghyun-cho> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/ai-knowledge-graph/id/yoshua-bengio> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#domain> "deep-learning" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#implementedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/pytorch> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/ai-knowledge-graph/id/learning-phrase-representations-using-rnn-encoder-decoder> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#maturity> "established" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/gated-recurrent-unit> <https://github.com/john1hsu/ai-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/ai-knowledge-graph/id/vanishing-gradient-problem> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/general-problem-solver> <http://purl.org/dc/terms/created> "2026-11-17" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/general-problem-solver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Model> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/general-problem-solver> <http://www.w3.org/2000/01/rdf-schema#label> "General Problem Solver" .
@@ -9653,6 +9678,26 @@
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/foundation-model/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/foundation-model/s6> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/foundation-model/s6> <https://schema.org/url> "https://crfm.stanford.edu/fmti/December-2025" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s1> <http://purl.org/dc/terms/publisher> "EMNLP 2014, pp. 1724–1734 (Cho, van Merriënboer, Gulcehre, Bahdanau, Bougares, Schwenk, Bengio), ACL Anthology" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s1> <http://purl.org/dc/terms/title> "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s1> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s1> <https://schema.org/url> "https://aclanthology.org/D14-1179" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s2> <http://purl.org/dc/terms/publisher> "Cho et al., authors' arXiv version rendered by ar5iv" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s2> <http://purl.org/dc/terms/title> "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation (arXiv:1406.1078, HTML)" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s2> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s2> <https://schema.org/url> "https://ar5iv.labs.arxiv.org/html/1406.1078" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s3> <http://purl.org/dc/terms/publisher> "arXiv:1412.3555 (Chung, Gulcehre, Cho, Bengio), December 2014" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s3> <http://purl.org/dc/terms/title> "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s3> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s3> <https://schema.org/url> "https://arxiv.org/abs/1412.3555" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s4> <http://purl.org/dc/terms/publisher> "PyTorch documentation" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s4> <http://purl.org/dc/terms/title> "torch.nn.GRU" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s4> <https://github.com/john1hsu/ai-knowledge-graph/ontology#sourceType> "official-docs" .
+<https://github.com/john1hsu/ai-knowledge-graph/id/source/gated-recurrent-unit/s4> <https://schema.org/url> "https://docs.pytorch.org/docs/stable/generated/torch.nn.GRU.md" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/general-problem-solver/s1> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/general-problem-solver/s1> <http://purl.org/dc/terms/title> "General Problem Solver" .
 <https://github.com/john1hsu/ai-knowledge-graph/id/source/general-problem-solver/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/ai-knowledge-graph/ontology#Source> .

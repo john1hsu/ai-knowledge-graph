@@ -2395,6 +2395,26 @@
     ]
   },
   {
+    "id": "kt:gated-recurrent-unit",
+    "title": "Gated recurrent unit",
+    "aliases": [
+      "GRU",
+      "gated recurrent network",
+      "GRU cell"
+    ],
+    "type": "Architecture",
+    "domain": "deep-learning",
+    "file": "articles/deep-learning/gated-recurrent-unit.md",
+    "created": "2026-12-11",
+    "maturity": "established",
+    "source_urls": [
+      "https://aclanthology.org/D14-1179",
+      "https://ar5iv.labs.arxiv.org/html/1406.1078",
+      "https://arxiv.org/abs/1412.3555",
+      "https://docs.pytorch.org/docs/stable/generated/torch.nn.GRU.md"
+    ]
+  },
+  {
     "id": "kt:general-problem-solver",
     "title": "General Problem Solver",
     "aliases": [
